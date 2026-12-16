@@ -11,7 +11,7 @@ Dự án phòng thủ IIS/ASP.NET. IOC cần xác minh nguồn, kiểm tra white
 
 ## Cập nhật đầy đủ ngày 16/12/2026
 - **[293 địa chỉ IP ứng viên phục vụ Threat Hunting](ioc/ip-blocklist-full-review.txt)** — KHÔNG tự động chặn trên FortiGate PROD.
-- [Master IOC CSV (347 bản ghi theo nguồn)](ioc/master-ioc.csv) và [lưu ý kiểm chứng IOC](ioc/FULL-IP-README.md).
+- [Master IOC CSV (347 bản ghi (338 lượt ghi nhận IP, 5 domain, 4 hash)](ioc/master-ioc.csv) và [lưu ý kiểm chứng IOC](ioc/FULL-IP-README.md).
 - [Tổng quan kỹ thuật, dấu hiệu, cách xử lý](docs/technical-overview.md) tham khảo [nemesiis.org](https://nemesiis.org/).
 - [Bộ công cụ OffSeq (MIT) có ghi nhận tác giả, hướng dẫn chạy](docs/offseq-toolkit.md): PowerShell, Python, KQL/SPL.
 - [Danh sách KB và link tải từ Microsoft Update Catalog](patches/windows-update-matrix.md): .NET Framework (08/12), Windows OOB (10/12), Hotpatch.
