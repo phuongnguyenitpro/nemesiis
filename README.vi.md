@@ -36,6 +36,12 @@ Master IOC: 338 lượt ghi nhận IP, 5 domain và 4 hash. Dữ liệu ngày 16
 
 [Đọc bài gốc Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) · [Danh sách KB](patches/windows-update-matrix.md) · [Quy trình ứng cứu](docs/incident-response.md)
 
+## Global Impact Tracker · v1.1.0 development
+
+**[Báo cáo thiệt hại toàn cầu](impact/DASHBOARD.md)** · [Ransomware cases](impact/ransomware/cases.csv) · [Historical trend](impact/statistics/daily-trend.csv)
+
+Huntress ghi nhận ít nhất 3.395 máy chủ (12/12); Sophos điều tra hơn 1.600 máy chủ (08–13/12). Không cộng dồn hai tập dữ liệu.
+
 ## 01 · Lỗ hổng và ảnh hưởng
 
 | CVE | Mô tả |
