@@ -30,6 +30,12 @@ Master IOC: 338 lượt ghi nhận IP, 5 domain và 4 hash. Dữ liệu ngày 16
 > [!WARNING]
 > Toàn bộ IOC ứng viên cần được kiểm chứng. Không kết nối danh sách IP đầy đủ trực tiếp vào Firewall PROD. Đã vá lỗi không đồng nghĩa máy chủ chưa bị xâm nhập.
 
+## Microsoft Security Advisory · 15/12/2026
+
+**[Hướng dẫn ứng cứu theo Microsoft](docs/microsoft-security-advisory.md)** — ARTEX, worm tự lây lan, điều tra, bản vá, machine key và Defender.
+
+[Đọc bài gốc Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) · [Danh sách KB](patches/windows-update-matrix.md) · [Quy trình ứng cứu](docs/incident-response.md)
+
 ## 01 · Lỗ hổng và ảnh hưởng
 
 | CVE | Mô tả |
