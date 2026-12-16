@@ -1,0 +1,3 @@
+# Source registry
+Reviewed: [Huntress](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet), [Sophos](https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware), [Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/), [BleepingComputer](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/).
+Monitoring targets: Microsoft MSRC, Trend Micro, ESET, CISA, CERT-EU, Acronis, FortiGuard, SecurityWeek, The Hacker News, Reuters, Shadowserver, OffSeq and other credible sources. Prefer primary evidence. Record publication and observation dates separately. No claim of exhaustive coverage.
