@@ -1,0 +1,5 @@
+case_id,reported_date,family,environment,victim,status,source
+SOPHOS-A,2026-12-13,Weaxor,production,Anonymous software company,reported,https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware
+SOPHOS-B,2026-12-13,Sorry,production,Anonymous,reported,https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware
+HUNTRESS-CLUSTER,2026-12-12,Unspecified,production,Anonymous multiple hosts,reported aggregate,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+UNIT42-LAB,2026-12-12,Sorry,research honeypot,,exclude from business totals,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
