@@ -1,0 +1,14 @@
+type,value,source,confidence,status
+ipv4,168.144.137.247,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,unverified,review_required
+ipv4,198.211.104.54,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,unverified,review_required
+ipv4,103.169.206.73,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+ipv4,177.104.169.18,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+domain,i.jiancai008.com,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+domain,i.zhzy999.net,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+domain,x.trustx.cc,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+domain,i.vietnam852.com,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+domain,site.jiancai008.com,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+sha256,3915ffe2f8f9bf922b3c2932bc36567d3502eb3d4ea39c6227ebb178715e5647,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+sha256,9a58148e4e1c76300bfb963558d0c8a66bee0a7f8a724ec91b6b3b05c0081b83,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+sha256,02c28d2dc4913434607a15947b93dc7c6185f7009f190bac8fc648e2d681fd41,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
+sha256,31ded54b265bfca16fcf092de87066e39c57c492a80ad967b5d4cc21998c7ac3,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unverified,review_required
