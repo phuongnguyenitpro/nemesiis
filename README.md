@@ -30,17 +30,30 @@ Master IOC: 338 IP-source observations, 5 domains and 4 hashes. Snapshot: 16 Dec
 > [!WARNING]
 > All candidate indicators require review. Do not connect the full IP list directly to a production firewall. Patch status does not establish absence of compromise.
 
+## Global Impact Dashboard | PhuongIT
+
+*Snapshot reviewed 16 December 2026 — not a live feed.*
+
+| Impacted servers (Huntress) | Organizations (Huntress) | Investigated servers (Sophos) | Customers (Sophos) |
+| :---: | :---: | :---: | :---: |
+| **≥ 3,395** | **~3,066** | **> 1,600** | **> 1,200** |
+
+Huntress: Dec 12, 13:33 UTC; Sophos: Dec 8–13. Do not sum cohorts. Global confirmed compromises and financial losses remain unknown.
+
+| Ransomware / incident | Observation |
+| --- | --- |
+| Weaxor / Sorry | Sophos — reported incidents |
+| Legacy Windows Server 2012 R2 | Huntress — ransomware observations |
+| Sorry | Unit 42 — research honeypot, excluded from business victim totals |
+| Trend Micro | Breach report pending primary-source review; not classified as ransomware |
+
+[Full Dashboard](impact/DASHBOARD.md) · [Ransomware Cases](impact/ransomware/cases.csv) · [Historical Trend](impact/statistics/daily-trend.csv) · [Source Registry](impact/sources/source-registry.md)
+
 ## Microsoft Security Advisory · 15 December 2026
 
 **[Microsoft guidance — operational digest](docs/microsoft-security-advisory.md)** — ARTEX, worm activity, investigation, patching, machine keys and Defender.
 
 [Original Microsoft article](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) · [KB downloads](patches/windows-update-matrix.md) · [Incident response](docs/incident-response.md)
-
-## Global Impact Tracker · v1.1.0 development
-
-**[Global impact dashboard](impact/DASHBOARD.md)** · [Ransomware cases](impact/ransomware/cases.csv) · [Historical trend](impact/statistics/daily-trend.csv)
-
-Huntress reported at least 3,395 impacted servers (Dec 12); Sophos investigated over 1,600 servers (Dec 8–13). Cohorts must not be summed.
 
 ## 01 · Vulnerability & impact
 
