@@ -30,6 +30,12 @@ Master IOC: 338 IP-source observations, 5 domains and 4 hashes. Snapshot: 16 Dec
 > [!WARNING]
 > All candidate indicators require review. Do not connect the full IP list directly to a production firewall. Patch status does not establish absence of compromise.
 
+## Microsoft Security Advisory · 15 December 2026
+
+**[Microsoft guidance — operational digest](docs/microsoft-security-advisory.md)** — ARTEX, worm activity, investigation, patching, machine keys and Defender.
+
+[Original Microsoft article](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) · [KB downloads](patches/windows-update-matrix.md) · [Incident response](docs/incident-response.md)
+
 ## 01 · Vulnerability & impact
 
 | CVE | Description |
