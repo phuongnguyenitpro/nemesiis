@@ -1,19 +1,100 @@
-# NemesIIS – PhuongIT
+<div align="center">
 
-Dự án phòng thủ IIS/ASP.NET. IOC cần xác minh nguồn, kiểm tra whitelist và phê duyệt trước PROD. Không tự động thay đổi firewall. Xem nguồn trong README.md.
+# NEMESIIS
+### Microsoft IIS & ASP.NET · Threat Intelligence & Defense
 
-## Tài liệu cập nhật 16/12/2026
-- [Mô tả lỗ hổng](docs/vulnerabilities.md)
+**PhuongIT Security Knowledge Base**
+
+![Version](https://img.shields.io/badge/version-1.0.0--RC-2563eb)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
+![Updated](https://img.shields.io/badge/updated-2026--12--16-64748b)
+![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
+
+[English](README.md) · [Tiếng Việt](README.vi.md) · [Changelog](CHANGELOG.md)
+
+</div>
+
+---
+
+Kho tri thức phòng thủ dành cho kỹ sư hạ tầng, quản trị hệ thống và SOC. Tổng hợp thông tin lỗ hổng, bản vá, IOC ứng viên và công cụ phát hiện có ghi nhận nguồn.
+
+## Tổng quan dữ liệu
+
+| IPv4 | Master IOC | Microsoft KB | Detection toolkit |
+| :---: | :---: | :---: | :---: |
+| **293** | **347** | **16** | **5** |
+| IP ứng viên duy nhất | Dòng dữ liệu | Mục tham chiếu tải | 3 scripts + 2 queries |
+
+Master IOC: 338 lượt ghi nhận IP, 5 domain và 4 hash. Dữ liệu ngày 16/12/2026.
+
+> [!WARNING]
+> Toàn bộ IOC ứng viên cần được kiểm chứng. Không kết nối danh sách IP đầy đủ trực tiếp vào Firewall PROD. Đã vá lỗi không đồng nghĩa máy chủ chưa bị xâm nhập.
+
+## 01 · Lỗ hổng và ảnh hưởng
+
+| CVE | Mô tả |
+| --- | --- |
+| CVE-2026-142748 | NemesIIS — ASP.NET Framework RCE |
+| CVE-2026-145705 | IIS2Bleed — Information disclosure |
+| CVE-2026-105519 | IIS access restriction bypass |
+
+Đối chiếu advisory để xác định phạm vi áp dụng. Báo cáo ảnh hưởng phân biệt hoạt động khai thác quan sát được với xâm nhập đã xác nhận.
+
+- [Tổng quan kỹ thuật](docs/technical-overview.md)
+- [Hệ thống ảnh hưởng](docs/vulnerabilities.md)
 - [Triệu chứng và phát hiện](docs/symptoms-and-detection.md)
-- [Danh sách KB](patches/windows-update-matrix.md)
-- [Quy trình vá lỗi](docs/patch-runbook.md)
-- [Thống kê ảnh hưởng](reports/2026-12-16-impact.md)
+- [Thống kê và diễn biến](reports/2026-12-16-impact.md)
 
-## Cập nhật đầy đủ ngày 16/12/2026
-- **[293 địa chỉ IP ứng viên phục vụ Threat Hunting](ioc/ip-blocklist-full-review.txt)** — KHÔNG tự động chặn trên FortiGate PROD.
-- [Master IOC CSV (347 bản ghi (338 lượt ghi nhận IP, 5 domain, 4 hash)](ioc/master-ioc.csv) và [lưu ý kiểm chứng IOC](ioc/FULL-IP-README.md).
-- [Tổng quan kỹ thuật, dấu hiệu, cách xử lý](docs/technical-overview.md) tham khảo [nemesiis.org](https://nemesiis.org/).
-- [Bộ công cụ OffSeq (MIT) có ghi nhận tác giả, hướng dẫn chạy](docs/offseq-toolkit.md): PowerShell, Python, KQL/SPL.
-- [Danh sách KB và link tải từ Microsoft Update Catalog](patches/windows-update-matrix.md): .NET Framework (08/12), Windows OOB (10/12), Hotpatch.
+## 02 · Threat Intelligence
 
-**An toàn vận hành:** IP ghi nhận không đồng nghĩa IP độc hại vĩnh viễn. Trước khi đưa vào FortiGate 200F / Viettel vFirewall phải xác minh, đối chiếu whitelist, lấy phê duyệt thay đổi, thử UAT và có rollback. Kịch bản bị xâm nhập phải xử lý forensic và persistence, không chỉ vá lỗi.
+| Dữ liệu | Mục đích | Truy cập |
+| --- | --- | --- |
+| Full IPv4 | 293 — Review only | [TXT](ioc/ip-blocklist-full-review.txt) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/ip-blocklist-full-review.txt) |
+| P1 candidates | 4 — Review required | [TXT](ioc/ip-blocklist-p1.txt) |
+| Master IOC | 347 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
+
+[Nguồn dữ liệu và kiểm soát False Positive](ioc/FULL-IP-README.md) · [FortiGate integration](firewall/fortigate/external-threat-feed.md)
+
+## 03 · Bản vá và khôi phục
+
+**[Danh sách KB và link tải Microsoft](patches/windows-update-matrix.md)**
+
+| Nhóm bản vá | Mục đích |
+| --- | --- |
+| .NET Framework — 08/12 | NemesIIS |
+| Windows CU / OOB — 10/12 | IIS-related fixes; verify applicability |
+
+Kiểm kê → Cô lập → Sao lưu → Kiểm thử DEV/UAT → Vá PROD → Reboot → Xác minh → Threat Hunting
+
+[Quy trình vá lỗi](docs/patch-runbook.md) · [Incident response](docs/incident-response.md)
+
+## 04 · Công cụ phát hiện
+
+| Tool | Chức năng |
+| --- | --- |
+| [Check-NemesIIS.ps1](third_party/offseq/Check-NemesIIS.ps1) | Kiểm tra bản vá và assembly |
+| [hunt_iis_logs.py](third_party/offseq/hunt_iis_logs.py) | IIS / HTTPERR log hunting |
+| [nemesiis_exposure.py](third_party/offseq/nemesiis_exposure.py) | Kiểm tra phơi lộ trong phạm vi được phép |
+| [KQL](third_party/offseq/queries/nemesiis_high.kql) / [SPL](third_party/offseq/queries/nemesiis_high.spl) | Sentinel / Splunk |
+
+[Hướng dẫn sử dụng](docs/offseq-toolkit.md) · [Original OffSeq MIT license](third_party/offseq/LICENSE)
+
+Công cụ do OffSeq phát triển, không phải mã nguồn của PhuongIT. Chưa kiểm thử thực thi tại môi trường nội bộ. Chỉ sử dụng trên hệ thống được cấp quyền.
+
+## 05 · Nguồn tham khảo
+
+- [Microsoft Security guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/)
+- [Microsoft MSRC](https://msrc.microsoft.com/update-guide/)
+- [Palo Alto Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/)
+- [OffSeq advisory](https://nemesiis.org/) · [Upstream toolkit](https://github.com/offseq/nemesiis-check)
+- [Sophos IOC source](https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv)
+
+---
+
+<div align="center">
+
+**Maintained by PhuongIT** · Defensive security · Community knowledge sharing
+
+[Security](SECURITY.md) · [Disclaimer](DISCLAIMER.md) · [Changelog](CHANGELOG.md)
+
+</div>
