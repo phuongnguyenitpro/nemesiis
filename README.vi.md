@@ -30,17 +30,30 @@ Master IOC: 338 lượt ghi nhận IP, 5 domain và 4 hash. Dữ liệu ngày 16
 > [!WARNING]
 > Toàn bộ IOC ứng viên cần được kiểm chứng. Không kết nối danh sách IP đầy đủ trực tiếp vào Firewall PROD. Đã vá lỗi không đồng nghĩa máy chủ chưa bị xâm nhập.
 
+## Global Impact Dashboard | PhuongIT
+
+*Dữ liệu rà soát 16/12/2026 — không phải số liệu trực tiếp.*
+
+| Máy chủ ảnh hưởng (Huntress) | Tổ chức (Huntress) | Máy chủ điều tra (Sophos) | Khách hàng (Sophos) |
+| :---: | :---: | :---: | :---: |
+| **≥ 3,395** | **~3,066** | **> 1,600** | **> 1,200** |
+
+Huntress: 12/12, 13:33 UTC; Sophos: 08–13/12. Không cộng dồn hai tập dữ liệu. Tổng số xâm nhập xác nhận và thiệt hại tài chính toàn cầu chưa xác định.
+
+| Ransomware / sự cố | Ghi nhận |
+| --- | --- |
+| Weaxor / Sorry | Sophos — sự cố được báo cáo |
+| Legacy Windows Server 2012 R2 | Huntress — ghi nhận ransomware |
+| Sorry | Unit 42 — honeypot nghiên cứu, không tính là nạn nhân doanh nghiệp |
+| Trend Micro | Báo cáo rò rỉ dữ liệu, chờ đối chiếu nguồn gốc; không phân loại ransomware |
+
+[Full Dashboard](impact/DASHBOARD.md) · [Ransomware Cases](impact/ransomware/cases.csv) · [Historical Trend](impact/statistics/daily-trend.csv) · [Source Registry](impact/sources/source-registry.md)
+
 ## Microsoft Security Advisory · 15/12/2026
 
 **[Hướng dẫn ứng cứu theo Microsoft](docs/microsoft-security-advisory.md)** — ARTEX, worm tự lây lan, điều tra, bản vá, machine key và Defender.
 
 [Đọc bài gốc Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) · [Danh sách KB](patches/windows-update-matrix.md) · [Quy trình ứng cứu](docs/incident-response.md)
-
-## Global Impact Tracker · v1.1.0 development
-
-**[Báo cáo thiệt hại toàn cầu](impact/DASHBOARD.md)** · [Ransomware cases](impact/ransomware/cases.csv) · [Historical trend](impact/statistics/daily-trend.csv)
-
-Huntress ghi nhận ít nhất 3.395 máy chủ (12/12); Sophos điều tra hơn 1.600 máy chủ (08–13/12). Không cộng dồn hai tập dữ liệu.
 
 ## 01 · Lỗ hổng và ảnh hưởng
 
