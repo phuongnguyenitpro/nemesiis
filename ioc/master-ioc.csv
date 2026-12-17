@@ -238,7 +238,7 @@ ipv4,167.99.45.48,https://github.com/grisutheguru/nemesiis-iocs/blob/main/NemesI
 ipv4,167.150.100.93,https://github.com/grisutheguru/nemesiis-iocs/blob/main/NemesIIS_IOC_Summary.md,unassessed,review_required,consolidated_report
 ipv4,167.172.148.209,https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv,unassessed,review_required,consolidated_report+url_host
 ipv4,167.172.148.209,https://github.com/grisutheguru/nemesiis-iocs/blob/main/NemesIIS_IOC_Summary.md,unassessed,review_required,consolidated_report+url_host
-ipv4,168.144.137.247,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,unassessed,review_required,prior_repository
+ipv4,168.144.137.247,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,high,review_required,confirmed_exploit_source_2026-12-12
 ipv4,168.232.86.184,https://github.com/grisutheguru/nemesiis-iocs/blob/main/NemesIIS_IOC_Summary.md,unassessed,review_required,consolidated_report
 ipv4,169.197.142.15,https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv,unassessed,review_required,consolidated_report+ip
 ipv4,169.197.142.15,https://github.com/grisutheguru/nemesiis-iocs/blob/main/NemesIIS_IOC_Summary.md,unassessed,review_required,consolidated_report+ip
@@ -313,7 +313,7 @@ ipv4,198.200.58.21,https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_
 ipv4,198.200.58.21,https://github.com/grisutheguru/nemesiis-iocs/blob/main/NemesIIS_IOC_Summary.md,unassessed,review_required,consolidated_report+ip+url_host
 ipv4,198.211.104.54,https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv,unassessed,review_required,consolidated_report+ip+prior_repository
 ipv4,198.211.104.54,https://github.com/grisutheguru/nemesiis-iocs/blob/main/NemesIIS_IOC_Summary.md,unassessed,review_required,consolidated_report+ip+prior_repository
-ipv4,198.211.104.54,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,unassessed,review_required,consolidated_report+ip+prior_repository
+ipv4,198.211.104.54,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,high,review_required,confirmed_payload_host_encryptor_communication_exploit_source_2026-12-12
 ipv4,200.125.32.102,https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv,unassessed,review_required,url_host
 ipv4,201.235.66.22,https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv,unassessed,review_required,ip
 ipv4,202.162.101.218,https://github.com/grisutheguru/nemesiis-iocs/blob/main/NemesIIS_IOC_Summary.md,unassessed,review_required,consolidated_report
@@ -346,3 +346,5 @@ sha256,3915ffe2f8f9bf922b3c2932bc36567d3502eb3d4ea39c6227ebb178715e5647,https://
 sha256,9a58148e4e1c76300bfb963558d0c8a66bee0a7f8a724ec91b6b3b05c0081b83,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unassessed,review_required,previous_candidate
 sha256,02c28d2dc4913434607a15947b93dc7c6185f7009f190bac8fc648e2d681fd41,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unassessed,review_required,previous_candidate
 sha256,31ded54b265bfca16fcf092de87066e39c57c492a80ad967b5d4cc21998c7ac3,https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,unassessed,review_required,previous_candidate
+url,http://198.211.104.54/data.js,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,high,review_required,confirmed_malicious_payload_url_2026-12-12
+sha256,c172cb49d6d903249d222772f912abe5b8f0334d402eb0a7f8011ad4c949a7fe,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,high,review_required,confirmed_ransom_note_artifact_2026-12-12
