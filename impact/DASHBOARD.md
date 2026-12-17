@@ -1,18 +1,21 @@
 # Global Impact Dashboard | PhuongIT
-Snapshot reviewed 2026-12-16; observation cutoffs differ.
+Snapshot reviewed 2026-12-17; updated daily when verified new evidence is available. Observation cutoffs differ.
 
 | Huntress impacted servers | Huntress organizations | Sophos investigated servers | Sophos customers |
 | :---: | :---: | :---: | :---: |
-| **3,395** | **~3,066** | **>1,600** | **>1,200** |
+| **≥3,722** | **~3,354** | **>1,600** | **>1,200** |
 
-Huntress cutoff Dec 12 13:33 UTC; Sophos Dec 8–13. Do not add cohorts. Worldwide confirmed compromises and financial loss remain unknown.
+Huntress observation cutoff: 2026-12-15 19:21 UTC (2026-12-16 02:21 ICT); 1,712 partners. Increase since Dec 12: 327 servers (+9.63%) and approximately 288 organizations. Sophos observation window: Dec 8–13. These are distinct, potentially overlapping vendor telemetry cohorts, not a worldwide victim count. Confirmed compromises worldwide and financial losses remain unknown.
 
 ## Ransomware
-Sophos documented Weaxor and Sorry incidents; Huntress reported ransomware on legacy Server 2012 R2 hosts. Unit 42 reported Sorry on a research Exchange environment; exclude honeypots from business victim totals. Cross-report overlap unknown.
+Sophos reported Weaxor and Sorry incidents. Huntress observed ransomware on legacy Server 2012 R2 systems. Unit 42 observed Sorry on a research Exchange environment; research honeypots are excluded from business victim totals. Cross-report overlap is unknown.
 
-## Other impact
-[Trend Micro breach report — BleepingComputer](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/) requires primary disclosure review; not classified as ransomware.
+## Confirmed non-ransomware incidents
+[Trend Micro's official notice](https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html) dated Dec 15 confirms a data leak from one affected IIS server involving some partner portal users. The number of affected people is undisclosed. Over 50,000 group assets were identified as potentially affected, not compromised; do not add this figure to victim counts. No ransomware classification is supported. The vendor reports affected passwords reset and no impact on its products or services. See [incident registry](incidents/cases.csv).
 
-[Huntress](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet) · [Sophos](https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware) · [Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/)
+## Threat intelligence
+Huntress Dec 15: attempted ASP.NET machine key theft on Exchange, suspicious activity using shared Cloudflare Quick Tunnels, possible (unconfirmed) Pikabot linkage. Sophos Dec 16 20:48 UTC published product-specific mitigation guidance. [Daily report](reports/2026/2026-12-17.md).
 
-[Case registry](ransomware/cases.csv) · [Historical trend](statistics/daily-trend.csv)
+[Huntress](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet) · [Sophos ransomware analysis](https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware) · [Sophos protection guidance](https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys) · [Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/) · [CERT-In](https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2026-3654&pageid=PUBADV01)
+
+[Ransomware registry](ransomware/cases.csv) · [Other incidents](incidents/cases.csv) · [Historical trend](statistics/daily-trend.csv) · [Source registry](sources/source-registry.md)
