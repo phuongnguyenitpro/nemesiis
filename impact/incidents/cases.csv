@@ -1,0 +1,2 @@
+case_id,reported_date,incident_type,environment,victim,status,confirmed_affected_servers,affected_persons,source
+TRENDMICRO-20261215,2026-12-15,data_leak,production,Trend Micro,confirmed_by_organization,1,unknown,https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html
