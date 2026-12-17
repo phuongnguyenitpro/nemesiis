@@ -1,3 +1,11 @@
 # Source registry
 Reviewed: [Huntress](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet), [Sophos](https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware), [Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/), [BleepingComputer](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/).
 Monitoring targets: Microsoft MSRC, Trend Micro, ESET, CISA, CERT-EU, Acronis, FortiGuard, SecurityWeek, The Hacker News, Reuters, Shadowserver, OffSeq and other credible sources. Prefer primary evidence. Record publication and observation dates separately. No claim of exhaustive coverage.
+
+## Verified 2026-12-17
+- [Huntress](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet) — Dec 15 telemetry cutoff and investigation update.
+- [Trend Micro Japan official disclosure](https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html) — confirmed data leakage, not ransomware.
+- [Sophos protection guidance](https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys) — Dec 16 20:48 UTC product-specific update.
+- [Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/) — Dec 12 IOC table, Dec 13 research honeypot observations.
+- [CERT-In](https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2026-3654&pageid=PUBADV01) — Dec 15 exploitation and mitigation advisory.
+- [Microsoft Security](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) — Dec 15 worm and IIS guidance.
