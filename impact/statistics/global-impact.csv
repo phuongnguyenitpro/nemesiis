@@ -1,6 +1,7 @@
 source,cutoff,metric,value,qualifier,url
-Huntress,2026-12-12T13:33:00Z,impacted_servers,3395,at least,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
-Huntress,2026-12-12T13:33:00Z,organizations,3066,approximate,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+Huntress,2026-12-15T19:21:00Z,impacted_servers,3722,at least,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+Huntress,2026-12-15T19:21:00Z,organizations,3354,approximate,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+Huntress,2026-12-15T19:21:00Z,partners,1712,observed,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
 Sophos,2026-12-13,investigated_servers,1600,greater than,https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware
 Sophos,2026-12-13,customers,1200,greater than,https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware
 Global,,financial_loss,,unknown,
