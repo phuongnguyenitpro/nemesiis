@@ -39,6 +39,10 @@ Review cloud protection, EDR blocking, compilation-directory exclusions and Exch
 | Host and log checks | [OffSeq toolkit](offseq-toolkit.md) |
 | IOC triage | [Master IOC](../ioc/master-ioc.csv) |
 | Recovery | [Incident response](incident-response.md) |
-| Impact | [Timeline and statistics](../reports/2026-12-16-impact.md) |
+| Impact | [Live repository dashboard (daily verified snapshots)](../impact/DASHBOARD.md) |
 
 For exact configuration settings, key-generation procedures, Defender detections and hunting queries, consult the [original Microsoft guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/). No exploit examples or vendor code are reproduced here.
+
+## 07 · 17 December cross-source update
+
+See the [daily threat intelligence report](../impact/reports/2026/2026-12-17.md) for Exchange application pool hunting, shared-cloud false-positive controls, and Sophos product-specific protection guidance. No new Microsoft KB was verified during this review.
