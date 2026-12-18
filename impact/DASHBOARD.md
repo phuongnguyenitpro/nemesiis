@@ -1,5 +1,5 @@
 # Global Impact Dashboard | PhuongIT
-Snapshot reviewed 2026-12-17; updated daily when verified new evidence is available. Observation cutoffs differ.
+Snapshot reviewed 2026-12-18; updated daily when verified new evidence is available. Observation cutoffs differ.
 
 | Huntress impacted servers | Huntress organizations | Sophos investigated servers | Sophos customers |
 | :---: | :---: | :---: | :---: |
@@ -19,3 +19,7 @@ Huntress Dec 15: attempted ASP.NET machine key theft on Exchange, suspicious act
 [Huntress](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet) · [Sophos ransomware analysis](https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware) · [Sophos protection guidance](https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys) · [Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/) · [CERT-In](https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2026-3654&pageid=PUBADV01)
 
 [Ransomware registry](ransomware/cases.csv) · [Other incidents](incidents/cases.csv) · [Historical trend](statistics/daily-trend.csv) · [Source registry](sources/source-registry.md)
+
+## 2026-12-18 update
+IIS2Bleed (CVE-2026-145705): NCSC-NL update Dec 17 16:00 confirms Microsoft reported active exploitation; MSRC page requires JavaScript in this review. [NCSC-NL](https://www.ncsc.nl/en/alerts/case-microsoft-net-framework-nemesiis). Exchange Team published a key rotation tool Dec 15, tested on SE RTM/CU1 only, not 2016/2019. Rotate per Mailbox server during maintenance after patching; Exchange default keys are per server, not shared across DAG. [Official tool](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/).
+[ReversingLabs IOC source](https://www.reversinglabs.com/blog/threat-bulletin-additional-nemesiis-detection-signals).
