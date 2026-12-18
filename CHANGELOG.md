@@ -1,5 +1,12 @@
 # Changelog
 
+### 2026-12-18 — Exploitation status and IOC delta
+- Recorded reported active exploitation of IIS2Bleed (CVE-2026-145705), corroborated by NCSC-NL; direct MSRC rendering was unavailable during review.
+- Linked Microsoft Exchange ASP.NET key rotation guidance; tested on SE RTM/CU1, not 2016/2019.
+- Added three malware SHA256 observations and one historical Cobalt Strike C2 source observation from ReversingLabs. Master IOC: 353 rows; unique IPv4: 293. P1 list unchanged.
+- Retained Huntress impact cutoff Dec 15 19:21 UTC (3,722 servers); no verified superseding KB or aggregate count in reviewed sources.
+- No firewall changes or release/tag changes. [Daily report](impact/reports/2026/2026-12-18.md).
+
 ### 2026-12-17 — Verified impact and IOC delta
 - Refreshed both README dashboards and data files: Huntress ≥3,722 impacted servers, ~3,354 organizations and 1,712 partners as of Dec 15 19:21 UTC.
 - Added vendor-confirmed Trend Micro data disclosure to separate non-ransomware registry; customer count unknown.
