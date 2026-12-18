@@ -9,3 +9,12 @@ Monitoring targets: Microsoft MSRC, Trend Micro, ESET, CISA, CERT-EU, Acronis, F
 - [Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/) — Dec 12 IOC table, Dec 13 research honeypot observations.
 - [CERT-In](https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2026-3654&pageid=PUBADV01) — Dec 15 exploitation and mitigation advisory.
 - [Microsoft Security](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) — Dec 15 worm and IIS guidance.
+
+## Reviewed 2026-12-18
+- [NCSC-NL](https://www.ncsc.nl/en/alerts/case-microsoft-net-framework-nemesiis) — Dec 17 update, corroborates Microsoft active exploitation status for IIS2Bleed.
+- [Microsoft MSRC CVE-2026-145705](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705) — primary reference; direct rendering unavailable during review.
+- [Microsoft CSS-Exchange](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/) — Exchange key rotation guidance, Dec 15.
+- [ReversingLabs](https://www.reversinglabs.com/blog/threat-bulletin-additional-nemesiis-detection-signals) — Dec 15 malware hashes and historical C2 evidence; current IP activity unknown.
+- [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/) — Dec 17 secondary exploitation/KEV reporting.
+
+See [daily report](../reports/2026/2026-12-18.md). No new aggregate impact count verified.
