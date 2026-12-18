@@ -11,3 +11,7 @@ Classic ASP.NET enabled on IIS is the primary NemesIIS exposure; ASP.NET Core al
 
 Sources: https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/
 https://cert.europa.eu/publications/security-advisories/2026-024
+
+## 2026-12-18 update
+IIS2Bleed (CVE-2026-145705): NCSC-NL update Dec 17 16:00 confirms Microsoft reported active exploitation; MSRC page requires JavaScript in this review. [NCSC-NL](https://www.ncsc.nl/en/alerts/case-microsoft-net-framework-nemesiis). Exchange Team published a key rotation tool Dec 15, tested on SE RTM/CU1 only, not 2016/2019. Rotate per Mailbox server during maintenance after patching; Exchange default keys are per server, not shared across DAG. [Official tool](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/).
+[ReversingLabs IOC source](https://www.reversinglabs.com/blog/threat-bulletin-additional-nemesiis-detection-signals).
