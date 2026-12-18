@@ -7,7 +7,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0--RC-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
-![Updated](https://img.shields.io/badge/updated-2026--12--17-64748b)
+![Updated](https://img.shields.io/badge/updated-2026--12--18-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · [Changelog](CHANGELOG.md)
@@ -22,17 +22,17 @@ Kho tri thức phòng thủ dành cho kỹ sư hạ tầng, quản trị hệ th
 
 | IPv4 | Master IOC | Microsoft KB | Detection toolkit |
 | :---: | :---: | :---: | :---: |
-| **293** | **349** | **16** | **5** |
+| **293** | **353** | **16** | **5** |
 | IP ứng viên duy nhất | Dòng dữ liệu | Mục tham chiếu tải | 3 scripts + 2 queries |
 
-Master IOC: 338 lượt ghi nhận IP, 5 domain, 5 hash và 1 URL. Dữ liệu ngày 17/12/2026.
+Master IOC: 339 lượt ghi nhận IP, 5 domain, 8 hash và 1 URL. Dữ liệu ngày 18/12/2026.
 
 > [!WARNING]
 > Toàn bộ IOC ứng viên cần được kiểm chứng. Không kết nối danh sách IP đầy đủ trực tiếp vào Firewall PROD. Đã vá lỗi không đồng nghĩa máy chủ chưa bị xâm nhập.
 
 ## Global Impact Dashboard | PhuongIT
 
-*Dữ liệu rà soát 17/12/2026 — cập nhật hằng ngày khi có dữ liệu xác minh; không phải số liệu thời gian thực.*
+*Dữ liệu rà soát 18/12/2026 — cập nhật hằng ngày khi có dữ liệu xác minh; không phải số liệu thời gian thực.*
 
 | Máy chủ ảnh hưởng (Huntress) | Tổ chức (Huntress) | Máy chủ điều tra (Sophos) | Khách hàng (Sophos) |
 | :---: | :---: | :---: | :---: |
@@ -48,6 +48,8 @@ Huntress: 15/12, 19:21 UTC; 1.712 đối tác; tăng 327 máy chủ (+9,63%) so 
 | Trend Micro | [Hãng xác nhận rò rỉ dữ liệu từ 1 máy chủ IIS](https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html); chưa rõ số người ảnh hưởng; không phân loại ransomware |
 
 [Full Dashboard](impact/DASHBOARD.md) · [Ransomware Cases](impact/ransomware/cases.csv) · [Other Incidents](impact/incidents/cases.csv) · [Historical Trend](impact/statistics/daily-trend.csv) · [Source Registry](impact/sources/source-registry.md)
+
+> **Cảnh báo 18/12: IIS2Bleed đã được xác nhận khai thác thực tế.** [NCSC-NL](https://www.ncsc.nl/en/alerts/case-microsoft-net-framework-nemesiis) · [Exchange key rotation](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/)
 
 ## Microsoft Security Advisory · 15/12/2026
 
@@ -68,7 +70,7 @@ Huntress: 15/12, 19:21 UTC; 1.712 đối tác; tăng 327 máy chủ (+9,63%) so 
 - [Tổng quan kỹ thuật](docs/technical-overview.md)
 - [Hệ thống ảnh hưởng](docs/vulnerabilities.md)
 - [Triệu chứng và phát hiện](docs/symptoms-and-detection.md)
-- [Báo cáo ảnh hưởng và Threat Intelligence mới nhất](impact/reports/2026/2026-12-17.md)
+- [Báo cáo ảnh hưởng và Threat Intelligence mới nhất](impact/reports/2026/2026-12-18.md)
 
 ## 02 · Threat Intelligence
 
@@ -76,7 +78,7 @@ Huntress: 15/12, 19:21 UTC; 1.712 đối tác; tăng 327 máy chủ (+9,63%) so 
 | --- | --- | --- |
 | Full IPv4 | 293 — Review only | [TXT](ioc/ip-blocklist-full-review.txt) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/ip-blocklist-full-review.txt) |
 | P1 candidates | 4 — Review required | [TXT](ioc/ip-blocklist-p1.txt) |
-| Master IOC | 349 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
+| Master IOC | 353 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
 
 [Nguồn dữ liệu và kiểm soát False Positive](ioc/FULL-IP-README.md) · [FortiGate integration](firewall/fortigate/external-threat-feed.md)
 
