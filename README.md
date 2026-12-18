@@ -7,7 +7,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0--RC-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
-![Updated](https://img.shields.io/badge/updated-2026--12--17-64748b)
+![Updated](https://img.shields.io/badge/updated-2026--12--18-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · [Changelog](CHANGELOG.md)
@@ -22,17 +22,17 @@ A defensive knowledge base for infrastructure engineers, system administrators a
 
 | IPv4 | Master IOC | Microsoft KB | Detection toolkit |
 | :---: | :---: | :---: | :---: |
-| **293** | **349** | **16** | **5** |
+| **293** | **353** | **16** | **5** |
 | Unique candidates | Data rows | Catalog references | 3 scripts + 2 queries |
 
-Master IOC: 338 IP-source observations, 5 domains, 5 hashes and 1 URL. Snapshot: 17 December 2026.
+Master IOC: 339 IP-source observations, 5 domains, 8 hashes and 1 URL. Snapshot: 18 December 2026.
 
 > [!WARNING]
 > All candidate indicators require review. Do not connect the full IP list directly to a production firewall. Patch status does not establish absence of compromise.
 
 ## Global Impact Dashboard | PhuongIT
 
-*Snapshot reviewed 17 December 2026 — refreshed daily when verified data changes; not a real-time feed.*
+*Snapshot reviewed 18 December 2026 — refreshed daily when verified data changes; not a real-time feed.*
 
 | Impacted servers (Huntress) | Organizations (Huntress) | Investigated servers (Sophos) | Customers (Sophos) |
 | :---: | :---: | :---: | :---: |
@@ -48,6 +48,8 @@ Huntress: Dec 15, 19:21 UTC; 1,712 partners; +327 servers (+9.63%) since Dec 12.
 | Trend Micro | [Vendor-confirmed information leak from 1 IIS server](https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html); impacted people unknown; not ransomware |
 
 [Full Dashboard](impact/DASHBOARD.md) · [Ransomware Cases](impact/ransomware/cases.csv) · [Other Incidents](impact/incidents/cases.csv) · [Historical Trend](impact/statistics/daily-trend.csv) · [Source Registry](impact/sources/source-registry.md)
+
+> **Dec 18 alert: IIS2Bleed active exploitation confirmed.** [NCSC-NL](https://www.ncsc.nl/en/alerts/case-microsoft-net-framework-nemesiis) · [Exchange key rotation](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/)
 
 ## Microsoft Security Advisory · 15 December 2026
 
@@ -68,7 +70,7 @@ See the linked advisories for applicability and current verification. The impact
 - [Technical overview](docs/technical-overview.md)
 - [Affected systems](docs/vulnerabilities.md)
 - [Symptoms and detection](docs/symptoms-and-detection.md)
-- [Latest impact and threat intelligence report](impact/reports/2026/2026-12-17.md)
+- [Latest impact and threat intelligence report](impact/reports/2026/2026-12-18.md)
 
 ## 02 · Threat intelligence
 
@@ -76,7 +78,7 @@ See the linked advisories for applicability and current verification. The impact
 | --- | --- | --- |
 | Full IPv4 | 293 — Review only | [TXT](ioc/ip-blocklist-full-review.txt) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/ip-blocklist-full-review.txt) |
 | P1 candidates | 4 — Review required | [TXT](ioc/ip-blocklist-p1.txt) |
-| Master IOC | 349 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
+| Master IOC | 353 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
 
 [Source attribution and false-positive guidance](ioc/FULL-IP-README.md) · [FortiGate integration](firewall/fortigate/external-threat-feed.md)
 
