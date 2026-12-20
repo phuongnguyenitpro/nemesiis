@@ -4,6 +4,8 @@ Mở file bên dưới → Copy raw file → dán đúng console ở cột giữ
 
 **Chỉ dùng trong UAT hoặc phạm vi cách ly.** Các lệnh thực sự ghi cấu hình khi chạy. Danh sách chưa được duyệt, có thể chứa IP cloud dùng chung, IP đổi chủ hoặc hết hiệu lực. Không có whitelist hay tự hết hạn ở chế độ này. Không gắn cả nhóm vào rule chặn PROD. Dùng [quy trình duyệt riêng](../README.md) cho enforcement.
 
+**Riêng FortiGate** dùng `OBJ-NEM-<IPv4>` và nhóm cố định `OBJ-G-NEM` thay cho tên trong snapshot. Kiểm tra các tên này trong VDOM đích trước khi chạy. `set member` thay thế danh sách hiện tại rồi `append member` thêm từng IP còn lại. Nếu nhóm đang được policy sử dụng, thay đổi có thể tác động ngay đến lưu lượng. File không xóa các object cũ hoặc nhóm `NEM_3580ee522f`.
+
 Trước khi dán, sao lưu, kiểm tra đúng ngữ cảnh và xác nhận toàn bộ tên bắt đầu bằng mã trong snapshot còn trống. Nếu trùng, dừng. Không dán lần hai. Bật delay khi gửi nhiều dòng qua SSH, kiểm tra từng lỗi và đếm thành viên trước khi lưu. Chưa UAT trên thiết bị thật.
 
 | File | Dán ở đâu | Tác động |
@@ -24,4 +26,4 @@ Hai script API cần bật API, cho phép máy quản trị và chứng thư HTT
 
 **Rollback** — kiểm tra tham chiếu trước. Hoàn tác riêng phần candidate còn pending hoặc xóa đúng nhóm vừa tạo rồi mới xóa các host do lần chạy này tạo. Trên Check Point publish phần hoàn tác. Với Windows xóa rule theo Name, Linux xóa table riêng, PF xóa bảng tạm, Sophos xóa từng IPList đã tạo. Không xóa đối tượng dùng chung.
 
-**Tạo lại từ thư mục gốc** — chạy `python3 generators/full_cli.py` sau khi cập nhật nguồn. Kiểm tra diff và snapshot trước khi commit. Script chỉ ghi file cục bộ. Mỗi bộ IP mới có tên riêng, không tự đồng bộ hoặc xóa nhóm cũ.
+**Tạo lại từ thư mục gốc** — chạy `python3 generators/full_cli.py` sau khi cập nhật nguồn. Kiểm tra diff và snapshot trước khi commit. Script chỉ ghi file cục bộ. Ngoại trừ FortiGate, mỗi bộ IP mới có tên riêng, không tự đồng bộ hoặc xóa nhóm cũ.
