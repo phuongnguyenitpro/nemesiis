@@ -21,16 +21,17 @@ def write(name, lines):
     (out / name).write_text("\n".join(lines) + "\n", encoding="utf8", newline="\n")
 
 
+fg_group = "OBJ-G-NEM"
 fg = ["config firewall address"]
 pan = ["configure"]
 for h, i in hosts:
-    fg.extend([f"edit {h}", f"set subnet {i} 255.255.255.255", "next"])
+    fg.extend([f"edit OBJ-NEM-{i}", f"set subnet {i} 255.255.255.255", "next"])
     pan.append(f"set address {h} ip-netmask {i}/32")
-fg.extend(["end", "config firewall addrgrp", f"edit {group}"])
+fg.extend(["end", "config firewall addrgrp", f"edit {fg_group}"])
 for n, (h, i) in enumerate(hosts):
-    fg.append(("append" if n else "set") + " member " + h)
+    fg.append(("append" if n else "set") + f" member OBJ-NEM-{i}")
     pan.append(f"set address-group {group} static {h}")
-write("fortigate.txt", fg + ["next", "end", f"show firewall addrgrp {group}"])
+write("fortigate.txt", fg + ["next", "end", f"show firewall addrgrp {fg_group}"])
 write("paloalto.txt", pan + [f"show address-group {group}"])
 write("cisco-asa.txt", ["configure terminal", f"object-group network {group}"] +
       ["network-object host " + i for i in addresses] + ["end", f"show running-config object-group id {group}"])
