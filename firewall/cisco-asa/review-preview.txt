@@ -1,0 +1,8 @@
+REVIEW ONLY - NOT AN IMPORT FILE - UNAPPROVED CANDIDATES
+REVIEW | --- objects.cli ---
+REVIEW | object-group network nmi_8e654e39_rv
+REVIEW |  network-object host 103.169.206.73
+REVIEW |  network-object host 168.144.137.247
+REVIEW |  network-object host 177.104.169.18
+REVIEW |  network-object host 198.211.104.54
+REVIEW |  exit
