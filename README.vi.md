@@ -7,7 +7,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0--RC-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
-![Updated](https://img.shields.io/badge/updated-2026--12--18-64748b)
+![Updated](https://img.shields.io/badge/updated-2026--12--20-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · [Changelog](CHANGELOG.md)
@@ -22,17 +22,17 @@ Kho tri thức phòng thủ dành cho kỹ sư hạ tầng, quản trị hệ th
 
 | IPv4 | Master IOC | Microsoft KB | Detection toolkit |
 | :---: | :---: | :---: | :---: |
-| **293** | **353** | **16** | **5** |
+| **293** | **355** | **16** | **5** |
 | IP ứng viên duy nhất | Dòng dữ liệu | Mục tham chiếu tải | 3 scripts + 2 queries |
 
-Master IOC: 339 lượt ghi nhận IP, 5 domain, 8 hash và 1 URL. Dữ liệu ngày 18/12/2026.
+Master IOC: 340 lượt ghi nhận IP, 6 domain, 8 hash và 1 URL. Dữ liệu ngày 20/12/2026.
 
 > [!WARNING]
 > Toàn bộ IOC ứng viên cần được kiểm chứng. Không kết nối danh sách IP đầy đủ trực tiếp vào Firewall PROD. Đã vá lỗi không đồng nghĩa máy chủ chưa bị xâm nhập.
 
 ## Global Impact Dashboard | PhuongIT
 
-*Dữ liệu rà soát 18/12/2026 — cập nhật hằng ngày khi có dữ liệu xác minh; không phải số liệu thời gian thực.*
+*Dữ liệu rà soát 20/12/2026 (bổ sung nguồn IOC; giữ nguyên mốc thống kê ảnh hưởng) — cập nhật hằng ngày khi có dữ liệu xác minh; không phải số liệu thời gian thực.*
 
 | Máy chủ ảnh hưởng (Huntress) | Tổ chức (Huntress) | Máy chủ điều tra (Sophos) | Khách hàng (Sophos) |
 | :---: | :---: | :---: | :---: |
@@ -70,7 +70,7 @@ Huntress: 15/12, 19:21 UTC; 1.712 đối tác; tăng 327 máy chủ (+9,63%) so 
 - [Tổng quan kỹ thuật](docs/technical-overview.md)
 - [Hệ thống ảnh hưởng](docs/vulnerabilities.md)
 - [Triệu chứng và phát hiện](docs/symptoms-and-detection.md)
-- [Báo cáo ảnh hưởng và Threat Intelligence mới nhất](impact/reports/2026/2026-12-18.md)
+- [Báo cáo ảnh hưởng và Threat Intelligence mới nhất](impact/reports/2026/2026-12-20.md)
 
 ## 02 · Threat Intelligence
 
@@ -78,7 +78,7 @@ Huntress: 15/12, 19:21 UTC; 1.712 đối tác; tăng 327 máy chủ (+9,63%) so 
 | --- | --- | --- |
 | Full IPv4 | 293 — Review only | [TXT](ioc/ip-blocklist-full-review.txt) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/ip-blocklist-full-review.txt) |
 | P1 candidates | 4 — Review required | [TXT](ioc/ip-blocklist-p1.txt) |
-| Master IOC | 353 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
+| Master IOC | 355 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
 
 [Nguồn dữ liệu và kiểm soát False Positive](ioc/FULL-IP-README.md) · [FortiGate integration](firewall/fortigate/external-threat-feed.md)
 
