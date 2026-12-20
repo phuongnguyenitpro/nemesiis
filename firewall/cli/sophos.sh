@@ -24,7 +24,7 @@ base = 'https://' + host
 user = ask('Username')
 password = getpass.getpass()
 
-name = 'NEM_3580ee522f'
+name = 'OBJ-G-NEM'
 ips = '''
 2.57.122.129
 2.59.219.38
@@ -322,15 +322,19 @@ ips = '''
 '''.split()
 
 login = f'<Login><Username>{escape(user)}</Username><Password>{escape(password)}</Password></Login>'
-for k in range(0, len(ips), 50):
-    obj = name + '_' + str(1 + k//50)
-    data = ','.join(ips[k:k+50])
-    xml = (f'<Request>{login}<Set operation="add"><IPHost><Name>{obj}</Name>'
-           f'<IPFamily>IPv4</IPFamily><HostType>IPList</HostType><ListOfIPAddresses>{data}</ListOfIPAddresses>'
-           '</IPHost></Set></Request>')
-    response = opener.open(base + '/webconsole/APIController', urlencode({'reqxml':xml}).encode(), timeout=45)
-    status = ET.fromstring(response.read()).find('.//IPHost/Status')
+def add(kind, obj, fields):
+    xml = (f'<Request>{login}<Set operation="add"><{kind}><Name>{obj}</Name>'
+           f'<IPFamily>IPv4</IPFamily>{fields}</{kind}></Set></Request>')
+    with opener.open(base + '/webconsole/APIController', urlencode({'reqxml':xml}).encode(), timeout=45) as response:
+        status = ET.fromstring(response.read()).find(f'.//{kind}/Status')
     if status is None or status.get('code') != '200':
         raise SystemExit('Check API status for ' + obj + ' before retrying')
     print(obj, status.text)
+
+members = []
+for ip in ips:
+    obj = 'OBJ-NEM-' + ip
+    add('IPHost', obj, f'<HostType>IP</HostType><IPAddress>{ip}</IPAddress>')
+    members.append(f'<Host>{obj}</Host>')
+add('IPHostGroup', name, '<HostList>' + ''.join(members) + '</HostList>')
 NEM_API
