@@ -1,0 +1,25 @@
+{
+  "addresses_sha256": "8e654e396e657036e2b41390498fc1a775f03142bf357964d57499df5c2fca3f",
+  "candidate_count": 4,
+  "excluded": [],
+  "files": [
+    "checkpoint/review-preview.txt",
+    "cisco-asa/review-preview.txt",
+    "cisco-firepower/review-preview.txt",
+    "fortigate/review-preview.txt",
+    "linux/review-preview.txt",
+    "mikrotik/review-preview.txt",
+    "opnsense/review-preview.txt",
+    "paloalto/review-preview.txt",
+    "pfsense/review-preview.txt",
+    "sophos/review-preview.txt",
+    "watchguard/review-preview.txt",
+    "windows/review-preview.txt"
+  ],
+  "firewall_changes": false,
+  "mode": "review",
+  "object_namespace": "nmi_8e654e39_rv",
+  "priority": "unassessed",
+  "selected_count": 4,
+  "version": "1.2.0"
+}
