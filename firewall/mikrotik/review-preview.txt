@@ -1,0 +1,7 @@
+REVIEW ONLY - NOT AN IMPORT FILE - UNAPPROVED CANDIDATES
+REVIEW | --- address-list.rsc ---
+REVIEW | /ip firewall address-list
+REVIEW | add list=nmi_8e654e39_rv address=103.169.206.73 comment="PhuongIT reviewed IOC"
+REVIEW | add list=nmi_8e654e39_rv address=168.144.137.247 comment="PhuongIT reviewed IOC"
+REVIEW | add list=nmi_8e654e39_rv address=177.104.169.18 comment="PhuongIT reviewed IOC"
+REVIEW | add list=nmi_8e654e39_rv address=198.211.104.54 comment="PhuongIT reviewed IOC"
