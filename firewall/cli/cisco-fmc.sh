@@ -24,7 +24,7 @@ base = 'https://' + host
 user = ask('Username')
 password = getpass.getpass()
 
-name = 'NEM_3580ee522f'
+name = 'OBJ-G-NEM'
 ips = '''
 2.57.122.129
 2.59.219.38
@@ -327,8 +327,20 @@ domain = str(uuid.UUID(headers['DOMAIN_UUID']))
 print('Default domain', domain)
 if ask('Type the displayed domain UUID to create the group') != domain:
     raise SystemExit('Cancelled')
-body = {'name':name, 'type':'NetworkGroup', 'literals':[{'type':'Host','value':i} for i in ips]}
-url = base + '/api/fmc_config/v1/domain/' + domain + '/object/networkgroups'
-r = opener.open(Request(url, json.dumps(body).encode(), {'X-auth-access-token':headers['X-auth-access-token'], 'Content-Type':'application/json'}), timeout=60)
-print(r.status, name, json.load(r).get('id'))
+import time
+def create(resource, body):
+    url = base + '/api/fmc_config/v1/domain/' + domain + '/object/' + resource
+    request = Request(url, json.dumps(body).encode(), {'X-auth-access-token':headers['X-auth-access-token'], 'Content-Type':'application/json'})
+    with opener.open(request, timeout=60) as response:
+        result = json.load(response)
+    if not result.get('id') or result.get('name') != body['name']:
+        raise SystemExit('Check FMC object ' + body['name'])
+    print(result['name'], result['id'])
+    return {'type':body['type'], 'id':result['id']}
+
+members = []
+for ip in ips:
+    members.append(create('hosts', {'name':'OBJ-NEM-' + ip, 'type':'Host', 'value':ip}))
+    time.sleep(1)
+create('networkgroups', {'name':name, 'type':'NetworkGroup', 'objects':members})
 NEM_API
