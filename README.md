@@ -84,6 +84,10 @@ See the linked advisories for applicability and current verification. The impact
 
 ## Multi-Vendor Firewall Toolkit · v1.2.0
 
+[**Copy CLI · Full IPv4 review list**](firewall/cli/) · [FortiGate](firewall/cli/fortigate.txt) · [Check Point](firewall/cli/checkpoint.sh) · [Cisco ASA](firewall/cli/cisco-asa.txt) · [WatchGuard](firewall/cli/watchguard.txt)
+
+These commands write isolated UAT objects when run. Never bind the full candidate list to a production deny rule.
+
 [12-platform firewall guide and review previews](firewall/README.md) · [Offline generator](generators/generate-blocklist.py) · [Review manifest](firewall/review-manifest.json)
 
 FortiGate · Cisco ASA / FMC · Sophos · Check Point · WatchGuard · Palo Alto · pfSense · OPNsense · MikroTik · Windows · Linux.
