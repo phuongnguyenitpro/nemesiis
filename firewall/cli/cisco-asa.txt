@@ -1,297 +1,1176 @@
 configure terminal
-object-group network NEM_3580ee522f
-network-object host 2.57.122.129
-network-object host 2.59.219.38
-network-object host 2.64.89.161
-network-object host 5.189.159.37
-network-object host 5.253.57.10
-network-object host 8.138.87.19
-network-object host 8.221.108.61
-network-object host 9.247.136.111
-network-object host 15.235.234.199
-network-object host 23.94.252.94
-network-object host 23.95.190.126
-network-object host 23.95.230.28
-network-object host 23.129.64.180
-network-object host 23.154.136.177
-network-object host 23.157.88.31
-network-object host 23.166.88.6
-network-object host 23.166.88.28
-network-object host 23.166.88.129
-network-object host 23.166.88.228
-network-object host 31.24.80.50
-network-object host 34.47.245.141
-network-object host 34.84.39.66
-network-object host 34.92.109.73
-network-object host 35.200.233.226
-network-object host 36.154.76.210
-network-object host 38.33.129.162
-network-object host 38.33.135.99
-network-object host 38.33.137.145
-network-object host 38.33.137.163
-network-object host 38.33.137.165
-network-object host 38.55.133.238
-network-object host 38.60.235.144
-network-object host 38.75.137.171
-network-object host 38.76.210.37
-network-object host 38.91.106.5
-network-object host 38.91.106.108
-network-object host 38.91.107.112
-network-object host 38.98.2.33
-network-object host 38.98.2.44
-network-object host 38.99.82.151
-network-object host 38.102.85.181
-network-object host 38.107.226.234
-network-object host 38.114.120.119
-network-object host 38.114.123.5
-network-object host 38.143.66.60
-network-object host 38.242.137.130
-network-object host 42.61.41.5
-network-object host 43.133.180.96
-network-object host 43.163.227.71
-network-object host 43.167.217.64
-network-object host 43.226.58.240
-network-object host 45.3.54.103
-network-object host 45.39.198.18
-network-object host 45.61.129.114
-network-object host 45.82.101.9
-network-object host 45.86.68.64
-network-object host 45.138.12.6
-network-object host 45.138.12.48
-network-object host 45.248.9.172
-network-object host 45.248.159.181
-network-object host 46.30.188.173
-network-object host 46.36.35.71
-network-object host 47.79.86.207
-network-object host 47.103.211.180
-network-object host 47.243.64.18
-network-object host 51.15.109.222
-network-object host 51.75.116.50
-network-object host 52.247.250.166
-network-object host 58.87.96.44
-network-object host 59.96.60.100
-network-object host 59.110.156.10
-network-object host 64.83.17.253
-network-object host 64.89.161.7
-network-object host 64.120.92.37
-network-object host 64.176.59.221
-network-object host 64.178.113.197
-network-object host 64.204.80.111
-network-object host 64.227.29.56
-network-object host 64.227.72.63
-network-object host 64.227.158.5
-network-object host 65.111.26.133
-network-object host 66.154.101.49
-network-object host 67.205.0.146
-network-object host 67.220.7.79
-network-object host 67.220.72.79
-network-object host 67.220.73.34
-network-object host 67.220.85.202
-network-object host 68.164.5.119
-network-object host 68.164.5.179
-network-object host 68.168.29.21
-network-object host 68.168.29.23
-network-object host 68.183.1.199
-network-object host 68.221.224.102
-network-object host 69.8.136.156
-network-object host 69.48.229.90
-network-object host 69.48.229.121
-network-object host 70.34.206.199
-network-object host 72.2.1.24
-network-object host 77.74.96.2
-network-object host 79.133.42.141
-network-object host 81.22.193.248
-network-object host 82.156.215.91
-network-object host 83.96.72.1
-network-object host 84.32.70.155
-network-object host 85.155.15.137
-network-object host 87.118.88.159
-network-object host 89.39.66.235
-network-object host 89.180.86.231
-network-object host 91.92.43.233
-network-object host 91.224.92.155
-network-object host 91.231.186.50
-network-object host 92.44.163.16
-network-object host 92.118.204.235
-network-object host 94.103.168.97
-network-object host 94.183.156.20
-network-object host 95.179.136.140
-network-object host 102.220.160.82
-network-object host 103.40.14.87
-network-object host 103.88.33.101
-network-object host 103.94.227.35
-network-object host 103.121.91.75
-network-object host 103.142.212.35
-network-object host 103.163.66.187
-network-object host 103.169.206.73
-network-object host 104.223.123.137
-network-object host 104.233.151.35
-network-object host 104.243.43.115
-network-object host 104.248.167.239
-network-object host 105.66.133.67
-network-object host 106.51.68.70
-network-object host 107.149.188.45
-network-object host 107.172.10.154
-network-object host 107.189.10.95
-network-object host 110.42.32.117
-network-object host 111.93.127.58
-network-object host 111.124.198.113
-network-object host 111.170.153.149
-network-object host 113.20.3.196
-network-object host 114.66.36.40
-network-object host 116.62.4.149
-network-object host 117.187.184.207
-network-object host 117.238.234.161
-network-object host 120.29.5.1
-network-object host 120.199.9.131
-network-object host 124.222.21.29
-network-object host 129.226.91.205
-network-object host 130.12.182.25
-network-object host 130.94.37.220
-network-object host 130.94.92.168
-network-object host 130.94.109.54
-network-object host 132.243.166.7
-network-object host 132.243.175.146
-network-object host 132.243.175.158
-network-object host 132.243.219.70
-network-object host 134.209.196.5
-network-object host 134.209.214.41
-network-object host 134.255.225.217
-network-object host 136.244.112.248
-network-object host 137.184.195.44
-network-object host 138.197.154.169
-network-object host 140.235.39.236
-network-object host 141.95.72.59
-network-object host 144.31.6.10
-network-object host 144.52.87.11
-network-object host 144.52.87.41
-network-object host 144.76.60.58
-network-object host 144.208.127.163
-network-object host 146.0.236.50
-network-object host 146.4.7.30
-network-object host 146.19.49.222
-network-object host 146.70.14.25
-network-object host 146.70.147.23
-network-object host 149.56.17.168
-network-object host 149.71.98.81
-network-object host 149.104.31.205
-network-object host 149.104.78.225
-network-object host 149.104.83.63
-network-object host 149.104.111.71
-network-object host 149.104.111.81
-network-object host 149.248.17.88
-network-object host 151.243.18.14
-network-object host 152.233.30.18
-network-object host 153.126.164.182
-network-object host 154.66.106.155
-network-object host 154.201.91.13
-network-object host 155.117.98.101
-network-object host 156.234.168.2
-network-object host 156.246.93.111
-network-object host 158.247.202.78
-network-object host 159.65.90.60
-network-object host 159.65.135.219
-network-object host 159.223.230.42
-network-object host 160.30.50.119
-network-object host 162.35.108.23
-network-object host 162.243.23.150
-network-object host 162.243.114.228
-network-object host 165.22.200.180
-network-object host 167.71.66.220
-network-object host 167.71.76.59
-network-object host 167.86.122.185
-network-object host 167.99.45.48
-network-object host 167.150.100.93
-network-object host 167.172.148.209
-network-object host 168.144.137.247
-network-object host 168.232.86.184
-network-object host 169.197.142.15
-network-object host 170.39.193.185
-network-object host 170.231.239.86
-network-object host 171.232.252.238
-network-object host 172.64.80.1
-network-object host 172.67.168.131
-network-object host 172.105.169.125
-network-object host 172.245.80.44
-network-object host 176.52.129.69
-network-object host 176.111.224.22
-network-object host 176.120.22.147
-network-object host 177.11.55.112
-network-object host 177.72.161.228
-network-object host 177.104.169.18
-network-object host 177.231.251.14
-network-object host 178.62.196.82
-network-object host 178.62.233.225
-network-object host 178.62.234.98
-network-object host 178.128.46.165
-network-object host 178.128.246.176
-network-object host 178.128.254.135
-network-object host 178.128.255.164
-network-object host 179.43.140.215
-network-object host 179.43.175.22
-network-object host 180.71.194.241
-network-object host 180.102.245.171
-network-object host 180.188.16.105
-network-object host 181.193.33.234
-network-object host 182.255.88.100
-network-object host 183.82.123.79
-network-object host 185.23.253.98
-network-object host 185.93.68.89
-network-object host 185.194.53.220
-network-object host 185.211.100.226
-network-object host 185.229.190.98
-network-object host 186.190.215.154
-network-object host 186.240.199.73
-network-object host 188.166.25.149
-network-object host 188.166.51.155
-network-object host 188.166.120.117
-network-object host 188.190.31.57
-network-object host 188.253.112.109
-network-object host 189.105.65.64
-network-object host 189.172.26.35
-network-object host 191.101.130.216
-network-object host 191.217.215.31
-network-object host 192.42.116.100
-network-object host 192.42.116.108
-network-object host 192.42.116.143
-network-object host 192.42.116.144
-network-object host 192.163.172.224
-network-object host 192.236.152.52
-network-object host 193.143.1.163
-network-object host 194.180.176.72
-network-object host 195.178.110.48
-network-object host 195.178.110.106
-network-object host 196.206.225.68
-network-object host 196.206.225.70
-network-object host 196.251.102.210
-network-object host 197.255.224.29
-network-object host 198.38.83.6
-network-object host 198.46.87.192
-network-object host 198.104.107.142
-network-object host 198.200.58.21
-network-object host 198.211.104.54
-network-object host 200.125.32.102
-network-object host 201.235.66.22
-network-object host 202.162.101.218
-network-object host 203.55.81.2
-network-object host 203.91.76.102
-network-object host 204.12.163.85
-network-object host 206.189.117.150
-network-object host 206.206.125.75
-network-object host 206.238.180.72
-network-object host 208.123.119.125
-network-object host 208.169.82.141
-network-object host 210.1.226.5
-network-object host 210.61.153.169
-network-object host 211.167.32.172
-network-object host 211.167.38.218
-network-object host 211.167.38.226
-network-object host 211.167.49.15
-network-object host 211.167.49.80
-network-object host 212.83.162.37
-network-object host 216.36.117.81
-network-object host 217.138.201.140
-network-object host 221.121.2.177
-network-object host 222.138.96.137
+object network OBJ-NEM-2.57.122.129
+host 2.57.122.129
+exit
+object network OBJ-NEM-2.59.219.38
+host 2.59.219.38
+exit
+object network OBJ-NEM-2.64.89.161
+host 2.64.89.161
+exit
+object network OBJ-NEM-5.189.159.37
+host 5.189.159.37
+exit
+object network OBJ-NEM-5.253.57.10
+host 5.253.57.10
+exit
+object network OBJ-NEM-8.138.87.19
+host 8.138.87.19
+exit
+object network OBJ-NEM-8.221.108.61
+host 8.221.108.61
+exit
+object network OBJ-NEM-9.247.136.111
+host 9.247.136.111
+exit
+object network OBJ-NEM-15.235.234.199
+host 15.235.234.199
+exit
+object network OBJ-NEM-23.94.252.94
+host 23.94.252.94
+exit
+object network OBJ-NEM-23.95.190.126
+host 23.95.190.126
+exit
+object network OBJ-NEM-23.95.230.28
+host 23.95.230.28
+exit
+object network OBJ-NEM-23.129.64.180
+host 23.129.64.180
+exit
+object network OBJ-NEM-23.154.136.177
+host 23.154.136.177
+exit
+object network OBJ-NEM-23.157.88.31
+host 23.157.88.31
+exit
+object network OBJ-NEM-23.166.88.6
+host 23.166.88.6
+exit
+object network OBJ-NEM-23.166.88.28
+host 23.166.88.28
+exit
+object network OBJ-NEM-23.166.88.129
+host 23.166.88.129
+exit
+object network OBJ-NEM-23.166.88.228
+host 23.166.88.228
+exit
+object network OBJ-NEM-31.24.80.50
+host 31.24.80.50
+exit
+object network OBJ-NEM-34.47.245.141
+host 34.47.245.141
+exit
+object network OBJ-NEM-34.84.39.66
+host 34.84.39.66
+exit
+object network OBJ-NEM-34.92.109.73
+host 34.92.109.73
+exit
+object network OBJ-NEM-35.200.233.226
+host 35.200.233.226
+exit
+object network OBJ-NEM-36.154.76.210
+host 36.154.76.210
+exit
+object network OBJ-NEM-38.33.129.162
+host 38.33.129.162
+exit
+object network OBJ-NEM-38.33.135.99
+host 38.33.135.99
+exit
+object network OBJ-NEM-38.33.137.145
+host 38.33.137.145
+exit
+object network OBJ-NEM-38.33.137.163
+host 38.33.137.163
+exit
+object network OBJ-NEM-38.33.137.165
+host 38.33.137.165
+exit
+object network OBJ-NEM-38.55.133.238
+host 38.55.133.238
+exit
+object network OBJ-NEM-38.60.235.144
+host 38.60.235.144
+exit
+object network OBJ-NEM-38.75.137.171
+host 38.75.137.171
+exit
+object network OBJ-NEM-38.76.210.37
+host 38.76.210.37
+exit
+object network OBJ-NEM-38.91.106.5
+host 38.91.106.5
+exit
+object network OBJ-NEM-38.91.106.108
+host 38.91.106.108
+exit
+object network OBJ-NEM-38.91.107.112
+host 38.91.107.112
+exit
+object network OBJ-NEM-38.98.2.33
+host 38.98.2.33
+exit
+object network OBJ-NEM-38.98.2.44
+host 38.98.2.44
+exit
+object network OBJ-NEM-38.99.82.151
+host 38.99.82.151
+exit
+object network OBJ-NEM-38.102.85.181
+host 38.102.85.181
+exit
+object network OBJ-NEM-38.107.226.234
+host 38.107.226.234
+exit
+object network OBJ-NEM-38.114.120.119
+host 38.114.120.119
+exit
+object network OBJ-NEM-38.114.123.5
+host 38.114.123.5
+exit
+object network OBJ-NEM-38.143.66.60
+host 38.143.66.60
+exit
+object network OBJ-NEM-38.242.137.130
+host 38.242.137.130
+exit
+object network OBJ-NEM-42.61.41.5
+host 42.61.41.5
+exit
+object network OBJ-NEM-43.133.180.96
+host 43.133.180.96
+exit
+object network OBJ-NEM-43.163.227.71
+host 43.163.227.71
+exit
+object network OBJ-NEM-43.167.217.64
+host 43.167.217.64
+exit
+object network OBJ-NEM-43.226.58.240
+host 43.226.58.240
+exit
+object network OBJ-NEM-45.3.54.103
+host 45.3.54.103
+exit
+object network OBJ-NEM-45.39.198.18
+host 45.39.198.18
+exit
+object network OBJ-NEM-45.61.129.114
+host 45.61.129.114
+exit
+object network OBJ-NEM-45.82.101.9
+host 45.82.101.9
+exit
+object network OBJ-NEM-45.86.68.64
+host 45.86.68.64
+exit
+object network OBJ-NEM-45.138.12.6
+host 45.138.12.6
+exit
+object network OBJ-NEM-45.138.12.48
+host 45.138.12.48
+exit
+object network OBJ-NEM-45.248.9.172
+host 45.248.9.172
+exit
+object network OBJ-NEM-45.248.159.181
+host 45.248.159.181
+exit
+object network OBJ-NEM-46.30.188.173
+host 46.30.188.173
+exit
+object network OBJ-NEM-46.36.35.71
+host 46.36.35.71
+exit
+object network OBJ-NEM-47.79.86.207
+host 47.79.86.207
+exit
+object network OBJ-NEM-47.103.211.180
+host 47.103.211.180
+exit
+object network OBJ-NEM-47.243.64.18
+host 47.243.64.18
+exit
+object network OBJ-NEM-51.15.109.222
+host 51.15.109.222
+exit
+object network OBJ-NEM-51.75.116.50
+host 51.75.116.50
+exit
+object network OBJ-NEM-52.247.250.166
+host 52.247.250.166
+exit
+object network OBJ-NEM-58.87.96.44
+host 58.87.96.44
+exit
+object network OBJ-NEM-59.96.60.100
+host 59.96.60.100
+exit
+object network OBJ-NEM-59.110.156.10
+host 59.110.156.10
+exit
+object network OBJ-NEM-64.83.17.253
+host 64.83.17.253
+exit
+object network OBJ-NEM-64.89.161.7
+host 64.89.161.7
+exit
+object network OBJ-NEM-64.120.92.37
+host 64.120.92.37
+exit
+object network OBJ-NEM-64.176.59.221
+host 64.176.59.221
+exit
+object network OBJ-NEM-64.178.113.197
+host 64.178.113.197
+exit
+object network OBJ-NEM-64.204.80.111
+host 64.204.80.111
+exit
+object network OBJ-NEM-64.227.29.56
+host 64.227.29.56
+exit
+object network OBJ-NEM-64.227.72.63
+host 64.227.72.63
+exit
+object network OBJ-NEM-64.227.158.5
+host 64.227.158.5
+exit
+object network OBJ-NEM-65.111.26.133
+host 65.111.26.133
+exit
+object network OBJ-NEM-66.154.101.49
+host 66.154.101.49
+exit
+object network OBJ-NEM-67.205.0.146
+host 67.205.0.146
+exit
+object network OBJ-NEM-67.220.7.79
+host 67.220.7.79
+exit
+object network OBJ-NEM-67.220.72.79
+host 67.220.72.79
+exit
+object network OBJ-NEM-67.220.73.34
+host 67.220.73.34
+exit
+object network OBJ-NEM-67.220.85.202
+host 67.220.85.202
+exit
+object network OBJ-NEM-68.164.5.119
+host 68.164.5.119
+exit
+object network OBJ-NEM-68.164.5.179
+host 68.164.5.179
+exit
+object network OBJ-NEM-68.168.29.21
+host 68.168.29.21
+exit
+object network OBJ-NEM-68.168.29.23
+host 68.168.29.23
+exit
+object network OBJ-NEM-68.183.1.199
+host 68.183.1.199
+exit
+object network OBJ-NEM-68.221.224.102
+host 68.221.224.102
+exit
+object network OBJ-NEM-69.8.136.156
+host 69.8.136.156
+exit
+object network OBJ-NEM-69.48.229.90
+host 69.48.229.90
+exit
+object network OBJ-NEM-69.48.229.121
+host 69.48.229.121
+exit
+object network OBJ-NEM-70.34.206.199
+host 70.34.206.199
+exit
+object network OBJ-NEM-72.2.1.24
+host 72.2.1.24
+exit
+object network OBJ-NEM-77.74.96.2
+host 77.74.96.2
+exit
+object network OBJ-NEM-79.133.42.141
+host 79.133.42.141
+exit
+object network OBJ-NEM-81.22.193.248
+host 81.22.193.248
+exit
+object network OBJ-NEM-82.156.215.91
+host 82.156.215.91
+exit
+object network OBJ-NEM-83.96.72.1
+host 83.96.72.1
+exit
+object network OBJ-NEM-84.32.70.155
+host 84.32.70.155
+exit
+object network OBJ-NEM-85.155.15.137
+host 85.155.15.137
+exit
+object network OBJ-NEM-87.118.88.159
+host 87.118.88.159
+exit
+object network OBJ-NEM-89.39.66.235
+host 89.39.66.235
+exit
+object network OBJ-NEM-89.180.86.231
+host 89.180.86.231
+exit
+object network OBJ-NEM-91.92.43.233
+host 91.92.43.233
+exit
+object network OBJ-NEM-91.224.92.155
+host 91.224.92.155
+exit
+object network OBJ-NEM-91.231.186.50
+host 91.231.186.50
+exit
+object network OBJ-NEM-92.44.163.16
+host 92.44.163.16
+exit
+object network OBJ-NEM-92.118.204.235
+host 92.118.204.235
+exit
+object network OBJ-NEM-94.103.168.97
+host 94.103.168.97
+exit
+object network OBJ-NEM-94.183.156.20
+host 94.183.156.20
+exit
+object network OBJ-NEM-95.179.136.140
+host 95.179.136.140
+exit
+object network OBJ-NEM-102.220.160.82
+host 102.220.160.82
+exit
+object network OBJ-NEM-103.40.14.87
+host 103.40.14.87
+exit
+object network OBJ-NEM-103.88.33.101
+host 103.88.33.101
+exit
+object network OBJ-NEM-103.94.227.35
+host 103.94.227.35
+exit
+object network OBJ-NEM-103.121.91.75
+host 103.121.91.75
+exit
+object network OBJ-NEM-103.142.212.35
+host 103.142.212.35
+exit
+object network OBJ-NEM-103.163.66.187
+host 103.163.66.187
+exit
+object network OBJ-NEM-103.169.206.73
+host 103.169.206.73
+exit
+object network OBJ-NEM-104.223.123.137
+host 104.223.123.137
+exit
+object network OBJ-NEM-104.233.151.35
+host 104.233.151.35
+exit
+object network OBJ-NEM-104.243.43.115
+host 104.243.43.115
+exit
+object network OBJ-NEM-104.248.167.239
+host 104.248.167.239
+exit
+object network OBJ-NEM-105.66.133.67
+host 105.66.133.67
+exit
+object network OBJ-NEM-106.51.68.70
+host 106.51.68.70
+exit
+object network OBJ-NEM-107.149.188.45
+host 107.149.188.45
+exit
+object network OBJ-NEM-107.172.10.154
+host 107.172.10.154
+exit
+object network OBJ-NEM-107.189.10.95
+host 107.189.10.95
+exit
+object network OBJ-NEM-110.42.32.117
+host 110.42.32.117
+exit
+object network OBJ-NEM-111.93.127.58
+host 111.93.127.58
+exit
+object network OBJ-NEM-111.124.198.113
+host 111.124.198.113
+exit
+object network OBJ-NEM-111.170.153.149
+host 111.170.153.149
+exit
+object network OBJ-NEM-113.20.3.196
+host 113.20.3.196
+exit
+object network OBJ-NEM-114.66.36.40
+host 114.66.36.40
+exit
+object network OBJ-NEM-116.62.4.149
+host 116.62.4.149
+exit
+object network OBJ-NEM-117.187.184.207
+host 117.187.184.207
+exit
+object network OBJ-NEM-117.238.234.161
+host 117.238.234.161
+exit
+object network OBJ-NEM-120.29.5.1
+host 120.29.5.1
+exit
+object network OBJ-NEM-120.199.9.131
+host 120.199.9.131
+exit
+object network OBJ-NEM-124.222.21.29
+host 124.222.21.29
+exit
+object network OBJ-NEM-129.226.91.205
+host 129.226.91.205
+exit
+object network OBJ-NEM-130.12.182.25
+host 130.12.182.25
+exit
+object network OBJ-NEM-130.94.37.220
+host 130.94.37.220
+exit
+object network OBJ-NEM-130.94.92.168
+host 130.94.92.168
+exit
+object network OBJ-NEM-130.94.109.54
+host 130.94.109.54
+exit
+object network OBJ-NEM-132.243.166.7
+host 132.243.166.7
+exit
+object network OBJ-NEM-132.243.175.146
+host 132.243.175.146
+exit
+object network OBJ-NEM-132.243.175.158
+host 132.243.175.158
+exit
+object network OBJ-NEM-132.243.219.70
+host 132.243.219.70
+exit
+object network OBJ-NEM-134.209.196.5
+host 134.209.196.5
+exit
+object network OBJ-NEM-134.209.214.41
+host 134.209.214.41
+exit
+object network OBJ-NEM-134.255.225.217
+host 134.255.225.217
+exit
+object network OBJ-NEM-136.244.112.248
+host 136.244.112.248
+exit
+object network OBJ-NEM-137.184.195.44
+host 137.184.195.44
+exit
+object network OBJ-NEM-138.197.154.169
+host 138.197.154.169
+exit
+object network OBJ-NEM-140.235.39.236
+host 140.235.39.236
+exit
+object network OBJ-NEM-141.95.72.59
+host 141.95.72.59
+exit
+object network OBJ-NEM-144.31.6.10
+host 144.31.6.10
+exit
+object network OBJ-NEM-144.52.87.11
+host 144.52.87.11
+exit
+object network OBJ-NEM-144.52.87.41
+host 144.52.87.41
+exit
+object network OBJ-NEM-144.76.60.58
+host 144.76.60.58
+exit
+object network OBJ-NEM-144.208.127.163
+host 144.208.127.163
+exit
+object network OBJ-NEM-146.0.236.50
+host 146.0.236.50
+exit
+object network OBJ-NEM-146.4.7.30
+host 146.4.7.30
+exit
+object network OBJ-NEM-146.19.49.222
+host 146.19.49.222
+exit
+object network OBJ-NEM-146.70.14.25
+host 146.70.14.25
+exit
+object network OBJ-NEM-146.70.147.23
+host 146.70.147.23
+exit
+object network OBJ-NEM-149.56.17.168
+host 149.56.17.168
+exit
+object network OBJ-NEM-149.71.98.81
+host 149.71.98.81
+exit
+object network OBJ-NEM-149.104.31.205
+host 149.104.31.205
+exit
+object network OBJ-NEM-149.104.78.225
+host 149.104.78.225
+exit
+object network OBJ-NEM-149.104.83.63
+host 149.104.83.63
+exit
+object network OBJ-NEM-149.104.111.71
+host 149.104.111.71
+exit
+object network OBJ-NEM-149.104.111.81
+host 149.104.111.81
+exit
+object network OBJ-NEM-149.248.17.88
+host 149.248.17.88
+exit
+object network OBJ-NEM-151.243.18.14
+host 151.243.18.14
+exit
+object network OBJ-NEM-152.233.30.18
+host 152.233.30.18
+exit
+object network OBJ-NEM-153.126.164.182
+host 153.126.164.182
+exit
+object network OBJ-NEM-154.66.106.155
+host 154.66.106.155
+exit
+object network OBJ-NEM-154.201.91.13
+host 154.201.91.13
+exit
+object network OBJ-NEM-155.117.98.101
+host 155.117.98.101
+exit
+object network OBJ-NEM-156.234.168.2
+host 156.234.168.2
+exit
+object network OBJ-NEM-156.246.93.111
+host 156.246.93.111
+exit
+object network OBJ-NEM-158.247.202.78
+host 158.247.202.78
+exit
+object network OBJ-NEM-159.65.90.60
+host 159.65.90.60
+exit
+object network OBJ-NEM-159.65.135.219
+host 159.65.135.219
+exit
+object network OBJ-NEM-159.223.230.42
+host 159.223.230.42
+exit
+object network OBJ-NEM-160.30.50.119
+host 160.30.50.119
+exit
+object network OBJ-NEM-162.35.108.23
+host 162.35.108.23
+exit
+object network OBJ-NEM-162.243.23.150
+host 162.243.23.150
+exit
+object network OBJ-NEM-162.243.114.228
+host 162.243.114.228
+exit
+object network OBJ-NEM-165.22.200.180
+host 165.22.200.180
+exit
+object network OBJ-NEM-167.71.66.220
+host 167.71.66.220
+exit
+object network OBJ-NEM-167.71.76.59
+host 167.71.76.59
+exit
+object network OBJ-NEM-167.86.122.185
+host 167.86.122.185
+exit
+object network OBJ-NEM-167.99.45.48
+host 167.99.45.48
+exit
+object network OBJ-NEM-167.150.100.93
+host 167.150.100.93
+exit
+object network OBJ-NEM-167.172.148.209
+host 167.172.148.209
+exit
+object network OBJ-NEM-168.144.137.247
+host 168.144.137.247
+exit
+object network OBJ-NEM-168.232.86.184
+host 168.232.86.184
+exit
+object network OBJ-NEM-169.197.142.15
+host 169.197.142.15
+exit
+object network OBJ-NEM-170.39.193.185
+host 170.39.193.185
+exit
+object network OBJ-NEM-170.231.239.86
+host 170.231.239.86
+exit
+object network OBJ-NEM-171.232.252.238
+host 171.232.252.238
+exit
+object network OBJ-NEM-172.64.80.1
+host 172.64.80.1
+exit
+object network OBJ-NEM-172.67.168.131
+host 172.67.168.131
+exit
+object network OBJ-NEM-172.105.169.125
+host 172.105.169.125
+exit
+object network OBJ-NEM-172.245.80.44
+host 172.245.80.44
+exit
+object network OBJ-NEM-176.52.129.69
+host 176.52.129.69
+exit
+object network OBJ-NEM-176.111.224.22
+host 176.111.224.22
+exit
+object network OBJ-NEM-176.120.22.147
+host 176.120.22.147
+exit
+object network OBJ-NEM-177.11.55.112
+host 177.11.55.112
+exit
+object network OBJ-NEM-177.72.161.228
+host 177.72.161.228
+exit
+object network OBJ-NEM-177.104.169.18
+host 177.104.169.18
+exit
+object network OBJ-NEM-177.231.251.14
+host 177.231.251.14
+exit
+object network OBJ-NEM-178.62.196.82
+host 178.62.196.82
+exit
+object network OBJ-NEM-178.62.233.225
+host 178.62.233.225
+exit
+object network OBJ-NEM-178.62.234.98
+host 178.62.234.98
+exit
+object network OBJ-NEM-178.128.46.165
+host 178.128.46.165
+exit
+object network OBJ-NEM-178.128.246.176
+host 178.128.246.176
+exit
+object network OBJ-NEM-178.128.254.135
+host 178.128.254.135
+exit
+object network OBJ-NEM-178.128.255.164
+host 178.128.255.164
+exit
+object network OBJ-NEM-179.43.140.215
+host 179.43.140.215
+exit
+object network OBJ-NEM-179.43.175.22
+host 179.43.175.22
+exit
+object network OBJ-NEM-180.71.194.241
+host 180.71.194.241
+exit
+object network OBJ-NEM-180.102.245.171
+host 180.102.245.171
+exit
+object network OBJ-NEM-180.188.16.105
+host 180.188.16.105
+exit
+object network OBJ-NEM-181.193.33.234
+host 181.193.33.234
+exit
+object network OBJ-NEM-182.255.88.100
+host 182.255.88.100
+exit
+object network OBJ-NEM-183.82.123.79
+host 183.82.123.79
+exit
+object network OBJ-NEM-185.23.253.98
+host 185.23.253.98
+exit
+object network OBJ-NEM-185.93.68.89
+host 185.93.68.89
+exit
+object network OBJ-NEM-185.194.53.220
+host 185.194.53.220
+exit
+object network OBJ-NEM-185.211.100.226
+host 185.211.100.226
+exit
+object network OBJ-NEM-185.229.190.98
+host 185.229.190.98
+exit
+object network OBJ-NEM-186.190.215.154
+host 186.190.215.154
+exit
+object network OBJ-NEM-186.240.199.73
+host 186.240.199.73
+exit
+object network OBJ-NEM-188.166.25.149
+host 188.166.25.149
+exit
+object network OBJ-NEM-188.166.51.155
+host 188.166.51.155
+exit
+object network OBJ-NEM-188.166.120.117
+host 188.166.120.117
+exit
+object network OBJ-NEM-188.190.31.57
+host 188.190.31.57
+exit
+object network OBJ-NEM-188.253.112.109
+host 188.253.112.109
+exit
+object network OBJ-NEM-189.105.65.64
+host 189.105.65.64
+exit
+object network OBJ-NEM-189.172.26.35
+host 189.172.26.35
+exit
+object network OBJ-NEM-191.101.130.216
+host 191.101.130.216
+exit
+object network OBJ-NEM-191.217.215.31
+host 191.217.215.31
+exit
+object network OBJ-NEM-192.42.116.100
+host 192.42.116.100
+exit
+object network OBJ-NEM-192.42.116.108
+host 192.42.116.108
+exit
+object network OBJ-NEM-192.42.116.143
+host 192.42.116.143
+exit
+object network OBJ-NEM-192.42.116.144
+host 192.42.116.144
+exit
+object network OBJ-NEM-192.163.172.224
+host 192.163.172.224
+exit
+object network OBJ-NEM-192.236.152.52
+host 192.236.152.52
+exit
+object network OBJ-NEM-193.143.1.163
+host 193.143.1.163
+exit
+object network OBJ-NEM-194.180.176.72
+host 194.180.176.72
+exit
+object network OBJ-NEM-195.178.110.48
+host 195.178.110.48
+exit
+object network OBJ-NEM-195.178.110.106
+host 195.178.110.106
+exit
+object network OBJ-NEM-196.206.225.68
+host 196.206.225.68
+exit
+object network OBJ-NEM-196.206.225.70
+host 196.206.225.70
+exit
+object network OBJ-NEM-196.251.102.210
+host 196.251.102.210
+exit
+object network OBJ-NEM-197.255.224.29
+host 197.255.224.29
+exit
+object network OBJ-NEM-198.38.83.6
+host 198.38.83.6
+exit
+object network OBJ-NEM-198.46.87.192
+host 198.46.87.192
+exit
+object network OBJ-NEM-198.104.107.142
+host 198.104.107.142
+exit
+object network OBJ-NEM-198.200.58.21
+host 198.200.58.21
+exit
+object network OBJ-NEM-198.211.104.54
+host 198.211.104.54
+exit
+object network OBJ-NEM-200.125.32.102
+host 200.125.32.102
+exit
+object network OBJ-NEM-201.235.66.22
+host 201.235.66.22
+exit
+object network OBJ-NEM-202.162.101.218
+host 202.162.101.218
+exit
+object network OBJ-NEM-203.55.81.2
+host 203.55.81.2
+exit
+object network OBJ-NEM-203.91.76.102
+host 203.91.76.102
+exit
+object network OBJ-NEM-204.12.163.85
+host 204.12.163.85
+exit
+object network OBJ-NEM-206.189.117.150
+host 206.189.117.150
+exit
+object network OBJ-NEM-206.206.125.75
+host 206.206.125.75
+exit
+object network OBJ-NEM-206.238.180.72
+host 206.238.180.72
+exit
+object network OBJ-NEM-208.123.119.125
+host 208.123.119.125
+exit
+object network OBJ-NEM-208.169.82.141
+host 208.169.82.141
+exit
+object network OBJ-NEM-210.1.226.5
+host 210.1.226.5
+exit
+object network OBJ-NEM-210.61.153.169
+host 210.61.153.169
+exit
+object network OBJ-NEM-211.167.32.172
+host 211.167.32.172
+exit
+object network OBJ-NEM-211.167.38.218
+host 211.167.38.218
+exit
+object network OBJ-NEM-211.167.38.226
+host 211.167.38.226
+exit
+object network OBJ-NEM-211.167.49.15
+host 211.167.49.15
+exit
+object network OBJ-NEM-211.167.49.80
+host 211.167.49.80
+exit
+object network OBJ-NEM-212.83.162.37
+host 212.83.162.37
+exit
+object network OBJ-NEM-216.36.117.81
+host 216.36.117.81
+exit
+object network OBJ-NEM-217.138.201.140
+host 217.138.201.140
+exit
+object network OBJ-NEM-221.121.2.177
+host 221.121.2.177
+exit
+object network OBJ-NEM-222.138.96.137
+host 222.138.96.137
+exit
+object-group network OBJ-G-NEM
+network-object object OBJ-NEM-2.57.122.129
+network-object object OBJ-NEM-2.59.219.38
+network-object object OBJ-NEM-2.64.89.161
+network-object object OBJ-NEM-5.189.159.37
+network-object object OBJ-NEM-5.253.57.10
+network-object object OBJ-NEM-8.138.87.19
+network-object object OBJ-NEM-8.221.108.61
+network-object object OBJ-NEM-9.247.136.111
+network-object object OBJ-NEM-15.235.234.199
+network-object object OBJ-NEM-23.94.252.94
+network-object object OBJ-NEM-23.95.190.126
+network-object object OBJ-NEM-23.95.230.28
+network-object object OBJ-NEM-23.129.64.180
+network-object object OBJ-NEM-23.154.136.177
+network-object object OBJ-NEM-23.157.88.31
+network-object object OBJ-NEM-23.166.88.6
+network-object object OBJ-NEM-23.166.88.28
+network-object object OBJ-NEM-23.166.88.129
+network-object object OBJ-NEM-23.166.88.228
+network-object object OBJ-NEM-31.24.80.50
+network-object object OBJ-NEM-34.47.245.141
+network-object object OBJ-NEM-34.84.39.66
+network-object object OBJ-NEM-34.92.109.73
+network-object object OBJ-NEM-35.200.233.226
+network-object object OBJ-NEM-36.154.76.210
+network-object object OBJ-NEM-38.33.129.162
+network-object object OBJ-NEM-38.33.135.99
+network-object object OBJ-NEM-38.33.137.145
+network-object object OBJ-NEM-38.33.137.163
+network-object object OBJ-NEM-38.33.137.165
+network-object object OBJ-NEM-38.55.133.238
+network-object object OBJ-NEM-38.60.235.144
+network-object object OBJ-NEM-38.75.137.171
+network-object object OBJ-NEM-38.76.210.37
+network-object object OBJ-NEM-38.91.106.5
+network-object object OBJ-NEM-38.91.106.108
+network-object object OBJ-NEM-38.91.107.112
+network-object object OBJ-NEM-38.98.2.33
+network-object object OBJ-NEM-38.98.2.44
+network-object object OBJ-NEM-38.99.82.151
+network-object object OBJ-NEM-38.102.85.181
+network-object object OBJ-NEM-38.107.226.234
+network-object object OBJ-NEM-38.114.120.119
+network-object object OBJ-NEM-38.114.123.5
+network-object object OBJ-NEM-38.143.66.60
+network-object object OBJ-NEM-38.242.137.130
+network-object object OBJ-NEM-42.61.41.5
+network-object object OBJ-NEM-43.133.180.96
+network-object object OBJ-NEM-43.163.227.71
+network-object object OBJ-NEM-43.167.217.64
+network-object object OBJ-NEM-43.226.58.240
+network-object object OBJ-NEM-45.3.54.103
+network-object object OBJ-NEM-45.39.198.18
+network-object object OBJ-NEM-45.61.129.114
+network-object object OBJ-NEM-45.82.101.9
+network-object object OBJ-NEM-45.86.68.64
+network-object object OBJ-NEM-45.138.12.6
+network-object object OBJ-NEM-45.138.12.48
+network-object object OBJ-NEM-45.248.9.172
+network-object object OBJ-NEM-45.248.159.181
+network-object object OBJ-NEM-46.30.188.173
+network-object object OBJ-NEM-46.36.35.71
+network-object object OBJ-NEM-47.79.86.207
+network-object object OBJ-NEM-47.103.211.180
+network-object object OBJ-NEM-47.243.64.18
+network-object object OBJ-NEM-51.15.109.222
+network-object object OBJ-NEM-51.75.116.50
+network-object object OBJ-NEM-52.247.250.166
+network-object object OBJ-NEM-58.87.96.44
+network-object object OBJ-NEM-59.96.60.100
+network-object object OBJ-NEM-59.110.156.10
+network-object object OBJ-NEM-64.83.17.253
+network-object object OBJ-NEM-64.89.161.7
+network-object object OBJ-NEM-64.120.92.37
+network-object object OBJ-NEM-64.176.59.221
+network-object object OBJ-NEM-64.178.113.197
+network-object object OBJ-NEM-64.204.80.111
+network-object object OBJ-NEM-64.227.29.56
+network-object object OBJ-NEM-64.227.72.63
+network-object object OBJ-NEM-64.227.158.5
+network-object object OBJ-NEM-65.111.26.133
+network-object object OBJ-NEM-66.154.101.49
+network-object object OBJ-NEM-67.205.0.146
+network-object object OBJ-NEM-67.220.7.79
+network-object object OBJ-NEM-67.220.72.79
+network-object object OBJ-NEM-67.220.73.34
+network-object object OBJ-NEM-67.220.85.202
+network-object object OBJ-NEM-68.164.5.119
+network-object object OBJ-NEM-68.164.5.179
+network-object object OBJ-NEM-68.168.29.21
+network-object object OBJ-NEM-68.168.29.23
+network-object object OBJ-NEM-68.183.1.199
+network-object object OBJ-NEM-68.221.224.102
+network-object object OBJ-NEM-69.8.136.156
+network-object object OBJ-NEM-69.48.229.90
+network-object object OBJ-NEM-69.48.229.121
+network-object object OBJ-NEM-70.34.206.199
+network-object object OBJ-NEM-72.2.1.24
+network-object object OBJ-NEM-77.74.96.2
+network-object object OBJ-NEM-79.133.42.141
+network-object object OBJ-NEM-81.22.193.248
+network-object object OBJ-NEM-82.156.215.91
+network-object object OBJ-NEM-83.96.72.1
+network-object object OBJ-NEM-84.32.70.155
+network-object object OBJ-NEM-85.155.15.137
+network-object object OBJ-NEM-87.118.88.159
+network-object object OBJ-NEM-89.39.66.235
+network-object object OBJ-NEM-89.180.86.231
+network-object object OBJ-NEM-91.92.43.233
+network-object object OBJ-NEM-91.224.92.155
+network-object object OBJ-NEM-91.231.186.50
+network-object object OBJ-NEM-92.44.163.16
+network-object object OBJ-NEM-92.118.204.235
+network-object object OBJ-NEM-94.103.168.97
+network-object object OBJ-NEM-94.183.156.20
+network-object object OBJ-NEM-95.179.136.140
+network-object object OBJ-NEM-102.220.160.82
+network-object object OBJ-NEM-103.40.14.87
+network-object object OBJ-NEM-103.88.33.101
+network-object object OBJ-NEM-103.94.227.35
+network-object object OBJ-NEM-103.121.91.75
+network-object object OBJ-NEM-103.142.212.35
+network-object object OBJ-NEM-103.163.66.187
+network-object object OBJ-NEM-103.169.206.73
+network-object object OBJ-NEM-104.223.123.137
+network-object object OBJ-NEM-104.233.151.35
+network-object object OBJ-NEM-104.243.43.115
+network-object object OBJ-NEM-104.248.167.239
+network-object object OBJ-NEM-105.66.133.67
+network-object object OBJ-NEM-106.51.68.70
+network-object object OBJ-NEM-107.149.188.45
+network-object object OBJ-NEM-107.172.10.154
+network-object object OBJ-NEM-107.189.10.95
+network-object object OBJ-NEM-110.42.32.117
+network-object object OBJ-NEM-111.93.127.58
+network-object object OBJ-NEM-111.124.198.113
+network-object object OBJ-NEM-111.170.153.149
+network-object object OBJ-NEM-113.20.3.196
+network-object object OBJ-NEM-114.66.36.40
+network-object object OBJ-NEM-116.62.4.149
+network-object object OBJ-NEM-117.187.184.207
+network-object object OBJ-NEM-117.238.234.161
+network-object object OBJ-NEM-120.29.5.1
+network-object object OBJ-NEM-120.199.9.131
+network-object object OBJ-NEM-124.222.21.29
+network-object object OBJ-NEM-129.226.91.205
+network-object object OBJ-NEM-130.12.182.25
+network-object object OBJ-NEM-130.94.37.220
+network-object object OBJ-NEM-130.94.92.168
+network-object object OBJ-NEM-130.94.109.54
+network-object object OBJ-NEM-132.243.166.7
+network-object object OBJ-NEM-132.243.175.146
+network-object object OBJ-NEM-132.243.175.158
+network-object object OBJ-NEM-132.243.219.70
+network-object object OBJ-NEM-134.209.196.5
+network-object object OBJ-NEM-134.209.214.41
+network-object object OBJ-NEM-134.255.225.217
+network-object object OBJ-NEM-136.244.112.248
+network-object object OBJ-NEM-137.184.195.44
+network-object object OBJ-NEM-138.197.154.169
+network-object object OBJ-NEM-140.235.39.236
+network-object object OBJ-NEM-141.95.72.59
+network-object object OBJ-NEM-144.31.6.10
+network-object object OBJ-NEM-144.52.87.11
+network-object object OBJ-NEM-144.52.87.41
+network-object object OBJ-NEM-144.76.60.58
+network-object object OBJ-NEM-144.208.127.163
+network-object object OBJ-NEM-146.0.236.50
+network-object object OBJ-NEM-146.4.7.30
+network-object object OBJ-NEM-146.19.49.222
+network-object object OBJ-NEM-146.70.14.25
+network-object object OBJ-NEM-146.70.147.23
+network-object object OBJ-NEM-149.56.17.168
+network-object object OBJ-NEM-149.71.98.81
+network-object object OBJ-NEM-149.104.31.205
+network-object object OBJ-NEM-149.104.78.225
+network-object object OBJ-NEM-149.104.83.63
+network-object object OBJ-NEM-149.104.111.71
+network-object object OBJ-NEM-149.104.111.81
+network-object object OBJ-NEM-149.248.17.88
+network-object object OBJ-NEM-151.243.18.14
+network-object object OBJ-NEM-152.233.30.18
+network-object object OBJ-NEM-153.126.164.182
+network-object object OBJ-NEM-154.66.106.155
+network-object object OBJ-NEM-154.201.91.13
+network-object object OBJ-NEM-155.117.98.101
+network-object object OBJ-NEM-156.234.168.2
+network-object object OBJ-NEM-156.246.93.111
+network-object object OBJ-NEM-158.247.202.78
+network-object object OBJ-NEM-159.65.90.60
+network-object object OBJ-NEM-159.65.135.219
+network-object object OBJ-NEM-159.223.230.42
+network-object object OBJ-NEM-160.30.50.119
+network-object object OBJ-NEM-162.35.108.23
+network-object object OBJ-NEM-162.243.23.150
+network-object object OBJ-NEM-162.243.114.228
+network-object object OBJ-NEM-165.22.200.180
+network-object object OBJ-NEM-167.71.66.220
+network-object object OBJ-NEM-167.71.76.59
+network-object object OBJ-NEM-167.86.122.185
+network-object object OBJ-NEM-167.99.45.48
+network-object object OBJ-NEM-167.150.100.93
+network-object object OBJ-NEM-167.172.148.209
+network-object object OBJ-NEM-168.144.137.247
+network-object object OBJ-NEM-168.232.86.184
+network-object object OBJ-NEM-169.197.142.15
+network-object object OBJ-NEM-170.39.193.185
+network-object object OBJ-NEM-170.231.239.86
+network-object object OBJ-NEM-171.232.252.238
+network-object object OBJ-NEM-172.64.80.1
+network-object object OBJ-NEM-172.67.168.131
+network-object object OBJ-NEM-172.105.169.125
+network-object object OBJ-NEM-172.245.80.44
+network-object object OBJ-NEM-176.52.129.69
+network-object object OBJ-NEM-176.111.224.22
+network-object object OBJ-NEM-176.120.22.147
+network-object object OBJ-NEM-177.11.55.112
+network-object object OBJ-NEM-177.72.161.228
+network-object object OBJ-NEM-177.104.169.18
+network-object object OBJ-NEM-177.231.251.14
+network-object object OBJ-NEM-178.62.196.82
+network-object object OBJ-NEM-178.62.233.225
+network-object object OBJ-NEM-178.62.234.98
+network-object object OBJ-NEM-178.128.46.165
+network-object object OBJ-NEM-178.128.246.176
+network-object object OBJ-NEM-178.128.254.135
+network-object object OBJ-NEM-178.128.255.164
+network-object object OBJ-NEM-179.43.140.215
+network-object object OBJ-NEM-179.43.175.22
+network-object object OBJ-NEM-180.71.194.241
+network-object object OBJ-NEM-180.102.245.171
+network-object object OBJ-NEM-180.188.16.105
+network-object object OBJ-NEM-181.193.33.234
+network-object object OBJ-NEM-182.255.88.100
+network-object object OBJ-NEM-183.82.123.79
+network-object object OBJ-NEM-185.23.253.98
+network-object object OBJ-NEM-185.93.68.89
+network-object object OBJ-NEM-185.194.53.220
+network-object object OBJ-NEM-185.211.100.226
+network-object object OBJ-NEM-185.229.190.98
+network-object object OBJ-NEM-186.190.215.154
+network-object object OBJ-NEM-186.240.199.73
+network-object object OBJ-NEM-188.166.25.149
+network-object object OBJ-NEM-188.166.51.155
+network-object object OBJ-NEM-188.166.120.117
+network-object object OBJ-NEM-188.190.31.57
+network-object object OBJ-NEM-188.253.112.109
+network-object object OBJ-NEM-189.105.65.64
+network-object object OBJ-NEM-189.172.26.35
+network-object object OBJ-NEM-191.101.130.216
+network-object object OBJ-NEM-191.217.215.31
+network-object object OBJ-NEM-192.42.116.100
+network-object object OBJ-NEM-192.42.116.108
+network-object object OBJ-NEM-192.42.116.143
+network-object object OBJ-NEM-192.42.116.144
+network-object object OBJ-NEM-192.163.172.224
+network-object object OBJ-NEM-192.236.152.52
+network-object object OBJ-NEM-193.143.1.163
+network-object object OBJ-NEM-194.180.176.72
+network-object object OBJ-NEM-195.178.110.48
+network-object object OBJ-NEM-195.178.110.106
+network-object object OBJ-NEM-196.206.225.68
+network-object object OBJ-NEM-196.206.225.70
+network-object object OBJ-NEM-196.251.102.210
+network-object object OBJ-NEM-197.255.224.29
+network-object object OBJ-NEM-198.38.83.6
+network-object object OBJ-NEM-198.46.87.192
+network-object object OBJ-NEM-198.104.107.142
+network-object object OBJ-NEM-198.200.58.21
+network-object object OBJ-NEM-198.211.104.54
+network-object object OBJ-NEM-200.125.32.102
+network-object object OBJ-NEM-201.235.66.22
+network-object object OBJ-NEM-202.162.101.218
+network-object object OBJ-NEM-203.55.81.2
+network-object object OBJ-NEM-203.91.76.102
+network-object object OBJ-NEM-204.12.163.85
+network-object object OBJ-NEM-206.189.117.150
+network-object object OBJ-NEM-206.206.125.75
+network-object object OBJ-NEM-206.238.180.72
+network-object object OBJ-NEM-208.123.119.125
+network-object object OBJ-NEM-208.169.82.141
+network-object object OBJ-NEM-210.1.226.5
+network-object object OBJ-NEM-210.61.153.169
+network-object object OBJ-NEM-211.167.32.172
+network-object object OBJ-NEM-211.167.38.218
+network-object object OBJ-NEM-211.167.38.226
+network-object object OBJ-NEM-211.167.49.15
+network-object object OBJ-NEM-211.167.49.80
+network-object object OBJ-NEM-212.83.162.37
+network-object object OBJ-NEM-216.36.117.81
+network-object object OBJ-NEM-217.138.201.140
+network-object object OBJ-NEM-221.121.2.177
+network-object object OBJ-NEM-222.138.96.137
 end
-show running-config object-group id NEM_3580ee522f
+show running-config object-group id OBJ-G-NEM
