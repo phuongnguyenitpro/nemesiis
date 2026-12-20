@@ -1,0 +1,8 @@
+REVIEW ONLY - NOT AN IMPORT FILE - UNAPPROVED CANDIDATES
+REVIEW | --- stage-disabled.ps1 ---
+REVIEW | param([switch]$Stage)
+REVIEW | $ErrorActionPreference = 'Stop'
+REVIEW | $addresses = @('103.169.206.73','168.144.137.247','177.104.169.18','198.211.104.54')
+REVIEW | if (Get-NetFirewallRule -Name 'nmi_8e654e39_rv_in','nmi_8e654e39_rv_out' -ErrorAction SilentlyContinue) { throw 'Rule name already exists; inspect before retry.' }
+REVIEW | New-NetFirewallRule -Name 'nmi_8e654e39_rv_in' -DisplayName 'nmi_8e654e39_rv_in' -Direction Inbound -Action Block -RemoteAddress $addresses -Enabled False -WhatIf:(-not $Stage)
+REVIEW | New-NetFirewallRule -Name 'nmi_8e654e39_rv_out' -DisplayName 'nmi_8e654e39_rv_out' -Direction Outbound -Action Block -RemoteAddress $addresses -Enabled False -WhatIf:(-not $Stage)
