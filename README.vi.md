@@ -5,7 +5,7 @@
 
 **PhuongIT Security Knowledge Base**
 
-![Version](https://img.shields.io/badge/version-1.0.0--RC-2563eb)
+![Version](https://img.shields.io/badge/version-1.2.0-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
 ![Updated](https://img.shields.io/badge/updated-2026--12--20-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
@@ -81,6 +81,14 @@ Huntress: 15/12, 19:21 UTC; 1.712 đối tác; tăng 327 máy chủ (+9,63%) so 
 | Master IOC | 355 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
 
 [Nguồn dữ liệu và kiểm soát False Positive](ioc/FULL-IP-README.md) · [FortiGate integration](firewall/fortigate/external-threat-feed.md)
+
+## Multi-Vendor Firewall Toolkit · v1.2.0
+
+[Hướng dẫn 12 nền tảng và bản xem trước](firewall/README.md) · [Generator offline](generators/generate-blocklist.py) · [Manifest rà soát](firewall/review-manifest.json)
+
+FortiGate · Cisco ASA / FMC · Sophos · Check Point · WatchGuard · Palo Alto · pfSense · OPNsense · MikroTik · Windows · Linux.
+
+Bản xem trước công khai không phải file nhập firewall. Chỉ xuất file cấu hình riêng khi có phê duyệt IOC, thời hạn và whitelist. Không tự triển khai. Đã kiểm thử Python cục bộ; chưa UAT trên thiết bị/firmware thực tế.
 
 ## 03 · Bản vá và khôi phục
 
