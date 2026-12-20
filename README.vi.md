@@ -16,7 +16,11 @@
 
 ---
 
-Kho tri thức phòng thủ dành cho kỹ sư hạ tầng, quản trị hệ thống và SOC. Tổng hợp thông tin lỗ hổng, bản vá, IOC ứng viên và công cụ phát hiện có ghi nhận nguồn.
+**NemesIIS – Threat Intelligence & Cyber Defense Toolkit**
+
+Dự án chia sẻ tri thức phòng thủ công khai do PhuongIT duy trì, dành cho quản trị hệ thống, kỹ sư hạ tầng, mạng, bảo mật và SOC. Tổng hợp thông tin lỗ hổng IIS/ASP.NET, IOC ứng viên, script cho nhiều nền tảng Firewall, công cụ phát hiện có ghi nhận nguồn, bản vá Microsoft, thống kê ảnh hưởng ransomware và hướng dẫn ứng cứu sự cố.
+
+**Phát hiện sớm – Phòng thủ chủ động – Ứng phó hiệu quả.**
 
 ## Tổng quan dữ liệu
 
