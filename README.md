@@ -5,7 +5,7 @@
 
 **PhuongIT Security Knowledge Base**
 
-![Version](https://img.shields.io/badge/version-1.0.0--RC-2563eb)
+![Version](https://img.shields.io/badge/version-1.2.0-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
 ![Updated](https://img.shields.io/badge/updated-2026--12--20-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
@@ -81,6 +81,14 @@ See the linked advisories for applicability and current verification. The impact
 | Master IOC | 355 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
 
 [Source attribution and false-positive guidance](ioc/FULL-IP-README.md) · [FortiGate integration](firewall/fortigate/external-threat-feed.md)
+
+## Multi-Vendor Firewall Toolkit · v1.2.0
+
+[12-platform firewall guide and review previews](firewall/README.md) · [Offline generator](generators/generate-blocklist.py) · [Review manifest](firewall/review-manifest.json)
+
+FortiGate · Cisco ASA / FMC · Sophos · Check Point · WatchGuard · Palo Alto · pfSense · OPNsense · MikroTik · Windows · Linux.
+
+Public previews are non-importable, unapproved candidates. Actual exports require private approval, expiry and whitelist; no firewall deployment. Local Python tests passed; appliance/firmware UAT pending.
 
 ## 03 · Patch & recovery
 
