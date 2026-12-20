@@ -1,4 +1,4 @@
-pfctl -t NEM_3580ee522f -T add -f - <<'NEM_PF'
+pfctl -t OBJ-G-NEM -T add -f - <<'NEM_PF'
 2.57.122.129
 2.59.219.38
 2.64.89.161
