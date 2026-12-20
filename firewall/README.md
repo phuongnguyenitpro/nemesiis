@@ -1,5 +1,9 @@
 # Multi-Vendor Firewall Threat Intelligence Toolkit | PhuongIT v1.2.0
 
+[**Copy CLI · Full IPv4 review list**](cli/) · [FortiGate](cli/fortigate.txt) · [Check Point](cli/checkpoint.sh) · [Cisco ASA](cli/cisco-asa.txt) · [WatchGuard](cli/watchguard.txt)
+
+These commands write isolated UAT objects when run. Never bind the full candidate list to a production deny rule.
+
 **REVIEW FIRST / OFFLINE ONLY.** This toolkit generates object definitions and import data; it never connects to or modifies a firewall. Existing P1 list is a candidate list, NOT an approved blocklist. All public preview lines are deliberately prefixed with REVIEW and cannot be used as a feed. Do not strip these prefixes to bypass approval. Do not publish an approved export to this public repository.
 
 ## Quick start (Python 3.10+; standard library only)
