@@ -18,3 +18,6 @@ Monitoring targets: Microsoft MSRC, Trend Micro, ESET, CISA, CERT-EU, Acronis, F
 - [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/) — Dec 17 secondary exploitation/KEV reporting.
 
 See [daily report](../reports/2026/2026-12-18.md). No new aggregate impact count verified.
+
+## Verified 2026-12-20
+- [Field Effect](https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748) — Dec 10 04:15 UTC first-party observation of attempted security-tool interference and persistence; historical payload delivery host and hostname. The Dec 16 update includes defensive hunting guidance. [Scoped review](../reports/2026/2026-12-20.md).
