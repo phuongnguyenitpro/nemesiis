@@ -84,6 +84,10 @@ Huntress: 15/12, 19:21 UTC; 1.712 đối tác; tăng 327 máy chủ (+9,63%) so 
 
 ## Multi-Vendor Firewall Toolkit · v1.2.0
 
+[**Copy CLI · Full IPv4 review list**](firewall/cli/) · [FortiGate](firewall/cli/fortigate.txt) · [Check Point](firewall/cli/checkpoint.sh) · [Cisco ASA](firewall/cli/cisco-asa.txt) · [WatchGuard](firewall/cli/watchguard.txt)
+
+Các lệnh ghi cấu hình UAT khi chạy. Không gắn cả danh sách vào chính sách chặn.
+
 [Hướng dẫn 12 nền tảng và bản xem trước](firewall/README.md) · [Generator offline](generators/generate-blocklist.py) · [Manifest rà soát](firewall/review-manifest.json)
 
 FortiGate · Cisco ASA / FMC · Sophos · Check Point · WatchGuard · Palo Alto · pfSense · OPNsense · MikroTik · Windows · Linux.
