@@ -352,3 +352,5 @@ sha256,82467fa1aa78855efa7a82b6592481c5e249bd8aa6fc5a11a85177f0ddbf4836,https://
 sha256,52cd6909d06b3fb07bb8bbde54ec317463051f2c937cc425d7fd12be9ae533c9,https://www.reversinglabs.com/blog/threat-bulletin-additional-nemesiis-detection-signals,high,review_required,cobalt_strike_dropper
 sha256,49802358d111c1e28a9919f50cc3e42f146381ec27bf3135c32035866ff3f377,https://www.reversinglabs.com/blog/threat-bulletin-additional-nemesiis-detection-signals,high,review_required,cobalt_strike_stager
 ipv4,38.33.137.165,https://www.reversinglabs.com/blog/threat-bulletin-additional-nemesiis-detection-signals,high,review_required,cobalt_strike_c2_historical
+ipv4,179.43.175.22,https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748,high,review_required,historical_payload_host_2026-12-10
+domain,179.43.175.22.nip.io,https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748,high,review_required,historical_payload_delivery_hostname_2026-12-10
