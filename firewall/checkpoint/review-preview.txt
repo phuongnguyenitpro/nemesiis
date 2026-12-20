@@ -1,0 +1,8 @@
+REVIEW ONLY - NOT AN IMPORT FILE - UNAPPROVED CANDIDATES
+REVIEW | --- management.cli ---
+REVIEW | mgmt_cli -s SESSION_FILE add host name nmi_8e654e39_rv_103_169_206_73 ip-address 103.169.206.73
+REVIEW | mgmt_cli -s SESSION_FILE add host name nmi_8e654e39_rv_168_144_137_247 ip-address 168.144.137.247
+REVIEW | mgmt_cli -s SESSION_FILE add host name nmi_8e654e39_rv_177_104_169_18 ip-address 177.104.169.18
+REVIEW | mgmt_cli -s SESSION_FILE add host name nmi_8e654e39_rv_198_211_104_54 ip-address 198.211.104.54
+REVIEW | mgmt_cli -s SESSION_FILE add group name nmi_8e654e39_rv
+REVIEW | mgmt_cli -s SESSION_FILE set group name nmi_8e654e39_rv members.add.1 nmi_8e654e39_rv_103_169_206_73 members.add.2 nmi_8e654e39_rv_168_144_137_247 members.add.3 nmi_8e654e39_rv_177_104_169_18 members.add.4 nmi_8e654e39_rv_198_211_104_54
