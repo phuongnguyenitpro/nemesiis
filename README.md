@@ -7,7 +7,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0--RC-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
-![Updated](https://img.shields.io/badge/updated-2026--12--18-64748b)
+![Updated](https://img.shields.io/badge/updated-2026--12--20-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · [Changelog](CHANGELOG.md)
@@ -22,17 +22,17 @@ A defensive knowledge base for infrastructure engineers, system administrators a
 
 | IPv4 | Master IOC | Microsoft KB | Detection toolkit |
 | :---: | :---: | :---: | :---: |
-| **293** | **353** | **16** | **5** |
+| **293** | **355** | **16** | **5** |
 | Unique candidates | Data rows | Catalog references | 3 scripts + 2 queries |
 
-Master IOC: 339 IP-source observations, 5 domains, 8 hashes and 1 URL. Snapshot: 18 December 2026.
+Master IOC: 340 IP-source observations, 6 domains, 8 hashes and 1 URL. Snapshot: 20 December 2026.
 
 > [!WARNING]
 > All candidate indicators require review. Do not connect the full IP list directly to a production firewall. Patch status does not establish absence of compromise.
 
 ## Global Impact Dashboard | PhuongIT
 
-*Snapshot reviewed 18 December 2026 — refreshed daily when verified data changes; not a real-time feed.*
+*Snapshot reviewed 20 December 2026 (scoped source update; impact cutoffs unchanged) — refreshed daily when verified data changes; not a real-time feed.*
 
 | Impacted servers (Huntress) | Organizations (Huntress) | Investigated servers (Sophos) | Customers (Sophos) |
 | :---: | :---: | :---: | :---: |
@@ -70,7 +70,7 @@ See the linked advisories for applicability and current verification. The impact
 - [Technical overview](docs/technical-overview.md)
 - [Affected systems](docs/vulnerabilities.md)
 - [Symptoms and detection](docs/symptoms-and-detection.md)
-- [Latest impact and threat intelligence report](impact/reports/2026/2026-12-18.md)
+- [Latest impact and threat intelligence report](impact/reports/2026/2026-12-20.md)
 
 ## 02 · Threat intelligence
 
@@ -78,7 +78,7 @@ See the linked advisories for applicability and current verification. The impact
 | --- | --- | --- |
 | Full IPv4 | 293 — Review only | [TXT](ioc/ip-blocklist-full-review.txt) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/ip-blocklist-full-review.txt) |
 | P1 candidates | 4 — Review required | [TXT](ioc/ip-blocklist-p1.txt) |
-| Master IOC | 353 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
+| Master IOC | 355 rows | [CSV](ioc/master-ioc.csv) · [RAW](https://raw.githubusercontent.com/phuongnguyenitpro/nemesiis/main/ioc/master-ioc.csv) |
 
 [Source attribution and false-positive guidance](ioc/FULL-IP-README.md) · [FortiGate integration](firewall/fortigate/external-threat-feed.md)
 
