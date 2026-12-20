@@ -16,7 +16,11 @@
 
 ---
 
-A defensive knowledge base for infrastructure engineers, system administrators and SOC teams. Consolidates vulnerability guidance, patch references, candidate indicators and attributed detection tools.
+**NemesIIS – Threat Intelligence & Cyber Defense Toolkit**
+
+A public defensive security resource maintained by PhuongIT for system administrators, infrastructure and network engineers, security engineers and SOC teams. It brings together IIS/ASP.NET vulnerability tracking, candidate IOC datasets, multi-vendor firewall scripts, attributed detection tools, Microsoft patch references, ransomware impact monitoring and incident response guidance.
+
+**Detect Early. Defend Proactively. Respond Effectively.**
 
 ## At a glance
 
