@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.0 — 2026-12-20 · Multi-Vendor Firewall Toolkit
+- Added offline generator for 12 platforms, vendor-specific preview files and configuration guidance with official references; review-only previews do not import directly.
+- Approved exports require private CSV with exact master IOC source, P1/P2, reviewer, expiry, and whitelist. No network/device operations; staged objects or disabled Windows rules only.
+- Eight local Python unit tests passed; review output reproducible; device-specific UAT remains pending.
+- No IOC data or P1 list changed by this release. [Toolkit](firewall/README.md).
+
 ### 2026-12-20 — Historical IOC source attribution
 - Added direct Field Effect attribution to an existing IPv4 and one historical payload-delivery hostname (Dec 10 report); master IOC 355 observations, unique IPv4 remains 293.
 - Updated both README files, dashboard, source registry and scoped daily report. No new impact count, P1 candidate or firewall change. [Daily report](impact/reports/2026/2026-12-20.md).
