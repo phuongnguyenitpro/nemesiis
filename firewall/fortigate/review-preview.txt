@@ -1,0 +1,30 @@
+REVIEW ONLY - NOT AN IMPORT FILE - UNAPPROVED CANDIDATES
+REVIEW | --- objects.cli ---
+REVIEW | config firewall address
+REVIEW |     edit "nmi_8e654e39_rv_103_169_206_73"
+REVIEW |         set type ipmask
+REVIEW |         set subnet 103.169.206.73 255.255.255.255
+REVIEW |     next
+REVIEW |     edit "nmi_8e654e39_rv_168_144_137_247"
+REVIEW |         set type ipmask
+REVIEW |         set subnet 168.144.137.247 255.255.255.255
+REVIEW |     next
+REVIEW |     edit "nmi_8e654e39_rv_177_104_169_18"
+REVIEW |         set type ipmask
+REVIEW |         set subnet 177.104.169.18 255.255.255.255
+REVIEW |     next
+REVIEW |     edit "nmi_8e654e39_rv_198_211_104_54"
+REVIEW |         set type ipmask
+REVIEW |         set subnet 198.211.104.54 255.255.255.255
+REVIEW |     next
+REVIEW | end
+REVIEW | config firewall addrgrp
+REVIEW |     edit "nmi_8e654e39_rv"
+REVIEW |         set member "nmi_8e654e39_rv_103_169_206_73" "nmi_8e654e39_rv_168_144_137_247" "nmi_8e654e39_rv_177_104_169_18" "nmi_8e654e39_rv_198_211_104_54"
+REVIEW |     next
+REVIEW | end
+REVIEW | --- ip-feed.txt ---
+REVIEW | 103.169.206.73
+REVIEW | 168.144.137.247
+REVIEW | 177.104.169.18
+REVIEW | 198.211.104.54
