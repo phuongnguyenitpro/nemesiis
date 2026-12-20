@@ -1,0 +1,2 @@
+# Local copy only. Add trusted IPv4 addresses/CIDRs including gateways, DNS, CDN,
+# business partners, infrastructure and management networks. Review before export.
