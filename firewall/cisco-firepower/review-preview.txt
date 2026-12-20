@@ -1,0 +1,51 @@
+REVIEW ONLY - NOT AN IMPORT FILE - UNAPPROVED CANDIDATES
+REVIEW | --- hosts.json ---
+REVIEW | [
+REVIEW |   {
+REVIEW |     "type": "Host",
+REVIEW |     "name": "nmi_8e654e39_rv_103_169_206_73",
+REVIEW |     "value": "103.169.206.73"
+REVIEW |   },
+REVIEW |   {
+REVIEW |     "type": "Host",
+REVIEW |     "name": "nmi_8e654e39_rv_168_144_137_247",
+REVIEW |     "value": "168.144.137.247"
+REVIEW |   },
+REVIEW |   {
+REVIEW |     "type": "Host",
+REVIEW |     "name": "nmi_8e654e39_rv_177_104_169_18",
+REVIEW |     "value": "177.104.169.18"
+REVIEW |   },
+REVIEW |   {
+REVIEW |     "type": "Host",
+REVIEW |     "name": "nmi_8e654e39_rv_198_211_104_54",
+REVIEW |     "value": "198.211.104.54"
+REVIEW |   }
+REVIEW | ]
+REVIEW | --- networkgroup.template.json ---
+REVIEW | {
+REVIEW |   "type": "NetworkGroup",
+REVIEW |   "name": "nmi_8e654e39_rv",
+REVIEW |   "objects": [
+REVIEW |     {
+REVIEW |       "type": "Host",
+REVIEW |       "name": "nmi_8e654e39_rv_103_169_206_73",
+REVIEW |       "id": "REPLACE_WITH_HOST_UUID_1"
+REVIEW |     },
+REVIEW |     {
+REVIEW |       "type": "Host",
+REVIEW |       "name": "nmi_8e654e39_rv_168_144_137_247",
+REVIEW |       "id": "REPLACE_WITH_HOST_UUID_2"
+REVIEW |     },
+REVIEW |     {
+REVIEW |       "type": "Host",
+REVIEW |       "name": "nmi_8e654e39_rv_177_104_169_18",
+REVIEW |       "id": "REPLACE_WITH_HOST_UUID_3"
+REVIEW |     },
+REVIEW |     {
+REVIEW |       "type": "Host",
+REVIEW |       "name": "nmi_8e654e39_rv_198_211_104_54",
+REVIEW |       "id": "REPLACE_WITH_HOST_UUID_4"
+REVIEW |     }
+REVIEW |   ]
+REVIEW | }
