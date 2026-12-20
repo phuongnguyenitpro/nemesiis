@@ -1,5 +1,9 @@
 # Changelog
 
+### 2026-12-20 — Historical IOC source attribution
+- Added direct Field Effect attribution to an existing IPv4 and one historical payload-delivery hostname (Dec 10 report); master IOC 355 observations, unique IPv4 remains 293.
+- Updated both README files, dashboard, source registry and scoped daily report. No new impact count, P1 candidate or firewall change. [Daily report](impact/reports/2026/2026-12-20.md).
+
 ### 2026-12-18 — Exploitation status and IOC delta
 - Recorded reported active exploitation of IIS2Bleed (CVE-2026-145705), corroborated by NCSC-NL; direct MSRC rendering was unavailable during review.
 - Linked Microsoft Exchange ASP.NET key rotation guidance; tested on SE RTM/CU1, not 2016/2019.
