@@ -1,0 +1,8 @@
+REVIEW ONLY - NOT AN IMPORT FILE - UNAPPROVED CANDIDATES
+REVIEW | --- iphost.entity.xml ---
+REVIEW | <IPHost>
+REVIEW |   <Name>nmi_8e654e39_rv</Name>
+REVIEW |   <IPFamily>IPv4</IPFamily>
+REVIEW |   <HostType>IPList</HostType>
+REVIEW |   <ListOfIPAddresses>103.169.206.73,168.144.137.247,177.104.169.18,198.211.104.54</ListOfIPAddresses>
+REVIEW | </IPHost>
