@@ -1,11 +1,14 @@
 # Global Impact Dashboard | PhuongIT
-Snapshot reviewed 2026-12-20 (scoped source update; impact cutoffs unchanged); updated daily when verified new evidence is available. Observation cutoffs differ.
+Reviewed 2026-12-24 01:00 UTC (scoped Beckhoff product advisory and KB reference update); impact cutoffs unchanged. Observation cutoffs differ.
 
 | Huntress impacted servers | Huntress organizations | Sophos investigated servers | Sophos customers |
 | :---: | :---: | :---: | :---: |
 | **≥3,722** | **~3,354** | **>1,600** | **>1,200** |
 
 Huntress observation cutoff: 2026-12-15 19:21 UTC (2026-12-16 02:21 ICT); 1,712 partners. Increase since Dec 12: 327 servers (+9.63%) and approximately 288 organizations. Sophos observation window: Dec 8–13. These are distinct, potentially overlapping vendor telemetry cohorts, not a worldwide victim count. Confirmed compromises worldwide and financial losses remain unknown.
+
+## Industrial / OT product exposure — Beckhoff
+On 2026-12-21 Beckhoff published [Security Advisory 2026-003 v1.0](https://download.beckhoff.com/download/Document/product-security/Advisories/advisory-2026-003.pdf) covering Windows-based IPC/CX products and three IIS-related CVEs. Product exposure is conditional on OS, image and configuration. The advisory does not report affected or compromised device counts, ransomware incidents or financial losses; these metrics remain unknown, and no victim totals were adjusted. See [advisory digest](../docs/beckhoff-advisory-2026-003.md) and [December 24 review](reports/2026/2026-12-24.md).
 
 ## Ransomware
 Sophos reported Weaxor and Sorry incidents. Huntress observed ransomware on legacy Server 2012 R2 systems. Unit 42 observed Sorry on a research Exchange environment; research honeypots are excluded from business victim totals. Cross-report overlap is unknown.

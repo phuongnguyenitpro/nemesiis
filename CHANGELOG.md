@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24 — Beckhoff OT advisory and KB reference update (toolkit v1.2.0 unchanged)
+- Added first-party Beckhoff Advisory 2026-003 v1.0 (published Dec 21), Windows IoT IPC/CX product exposure, TwinCAT HMI scope and two-track OT patch guidance including ESU/compatibility precautions.
+- Added two Microsoft-confirmed Dec 8 .NET KB references (KB5139806 and KB5139772); unique KB reference count 16 → 18. This is a reference expansion, not new patch release.
+- Synchronized English/Vietnamese README, impact dashboard, sources, timeline, vulnerability documentation and [scoped review](impact/reports/2026/2026-12-24.md).
+- No new malicious IOC or confirmed incident count; 355 master rows, 293 IPv4 and 4 P1 candidates remain unchanged. Existing impact cutoffs, CSVs, generator, firewall review previews and release tags preserved.
+
 ## v1.2.0 — 2026-12-20 · Multi-Vendor Firewall Toolkit
 - Added offline generator for 12 platforms, vendor-specific preview files and configuration guidance with official references; review-only previews do not import directly.
 - Approved exports require private CSV with exact master IOC source, P1/P2, reviewer, expiry, and whitelist. No network/device operations; staged objects or disabled Windows rules only.

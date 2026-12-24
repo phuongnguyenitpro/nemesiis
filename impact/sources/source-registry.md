@@ -21,3 +21,10 @@ See [daily report](../reports/2026/2026-12-18.md). No new aggregate impact count
 
 ## Verified 2026-12-20
 - [Field Effect](https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748) — Dec 10 04:15 UTC first-party observation of attempted security-tool interference and persistence; historical payload delivery host and hostname. The Dec 16 update includes defensive hunting guidance. [Scoped review](../reports/2026/2026-12-20.md).
+
+## Verified 2026-12-24 (01:00 UTC)
+- [Beckhoff Security Advisory 2026-003 v1.0](https://download.beckhoff.com/download/Document/product-security/Advisories/advisory-2026-003.pdf) — published/updated 2026-12-21; first-party OT product exposure and remediation guidance for IPC/CX and Windows IoT. High confidence for vendor-described scope; compromise and loss counts unknown; no malicious IOC provided.
+- [Microsoft Support KB5139806](https://support.microsoft.com/en-us/servicing/dotnetframework/windows-10/21h2/2026/12/december-8-2026-5139806) · [Microsoft Update Catalog](https://catalog.update.microsoft.com/Search.aspx?q=5139806) — Dec 8 .NET update for Windows 10 21H2, explicitly addresses CVE-2026-142748.
+- [Microsoft Support KB5139772](https://support.microsoft.com/en-gb/servicing/dotnetframework/windows-10/1809/2026/12/december-8-2026-5139772) · [Microsoft Update Catalog](https://catalog.update.microsoft.com/Search.aspx?q=5139772) — Dec 8 .NET update covering Windows 10 1809 and Windows Server 2019, explicitly addresses CVE-2026-142748.
+
+[Scoped daily report](../reports/2026/2026-12-24.md). No new IOC or incident count established by these sources.

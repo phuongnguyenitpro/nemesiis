@@ -7,7 +7,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.2.0-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
-![Updated](https://img.shields.io/badge/updated-2026--12--20-64748b)
+![Updated](https://img.shields.io/badge/updated-2026--12--24-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · [Changelog](CHANGELOG.md)
@@ -22,21 +22,9 @@ A public defensive security resource maintained by PhuongIT for system administr
 
 **Detect Early. Defend Proactively. Respond Effectively.**
 
-## At a glance
-
-| IPv4 | Master IOC | Microsoft KB | Detection toolkit |
-| :---: | :---: | :---: | :---: |
-| **293** | **355** | **16** | **5** |
-| Unique candidates | Data rows | Catalog references | 3 scripts + 2 queries |
-
-Master IOC: 340 IP-source observations, 6 domains, 8 hashes and 1 URL. Snapshot: 20 December 2026.
-
-> [!WARNING]
-> All candidate indicators require review. Do not connect the full IP list directly to a production firewall. Patch status does not establish absence of compromise.
-
 ## Global Impact Dashboard | PhuongIT
 
-*Snapshot reviewed 20 December 2026 (scoped source update; impact cutoffs unchanged) — refreshed daily when verified data changes; not a real-time feed.*
+*Reviewed 24 December 2026, 01:00 UTC (scoped Beckhoff OT advisory and KB reference update; impact cutoffs unchanged). Not a real-time feed.*
 
 | Impacted servers (Huntress) | Organizations (Huntress) | Investigated servers (Sophos) | Customers (Sophos) |
 | :---: | :---: | :---: | :---: |
@@ -54,6 +42,20 @@ Huntress: Dec 15, 19:21 UTC; 1,712 partners; +327 servers (+9.63%) since Dec 12.
 [Full Dashboard](impact/DASHBOARD.md) · [Ransomware Cases](impact/ransomware/cases.csv) · [Other Incidents](impact/incidents/cases.csv) · [Historical Trend](impact/statistics/daily-trend.csv) · [Source Registry](impact/sources/source-registry.md)
 
 > **Dec 18 alert: IIS2Bleed active exploitation confirmed.** [NCSC-NL](https://www.ncsc.nl/en/alerts/case-microsoft-net-framework-nemesiis) · [Exchange key rotation](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/)
+
+> **Dec 21 OT alert: Beckhoff Security Advisory 2026-003 v1.0.** Windows IoT-based IPC/CX devices may be affected; this is product exposure scope, not confirmed compromises. [Advisory digest](docs/beckhoff-advisory-2026-003.md) · [Original PDF](https://download.beckhoff.com/download/Document/product-security/Advisories/advisory-2026-003.pdf)
+
+## At a glance
+
+| IPv4 | Master IOC | Microsoft KB | Detection toolkit |
+| :---: | :---: | :---: | :---: |
+| **293** | **355** | **18** | **5** |
+| Unique candidates | Data rows | Catalog references | 3 scripts + 2 queries |
+
+Master IOC: 340 IP-source observations, 6 domains, 8 hashes and 1 URL. IOC data snapshot: 20 December 2026, count rechecked 24 December. The 18 KB references include two previously released Dec 8 KBs added during the Beckhoff review.
+
+> [!WARNING]
+> All candidate indicators require review. Do not connect the full IP list directly to a production firewall. Patch status does not establish absence of compromise.
 
 ## Microsoft Security Advisory · 15 December 2026
 
@@ -74,7 +76,7 @@ See the linked advisories for applicability and current verification. The impact
 - [Technical overview](docs/technical-overview.md)
 - [Affected systems](docs/vulnerabilities.md)
 - [Symptoms and detection](docs/symptoms-and-detection.md)
-- [Latest impact and threat intelligence report](impact/reports/2026/2026-12-20.md)
+- [Latest impact and threat intelligence report](impact/reports/2026/2026-12-24.md)
 
 ## 02 · Threat intelligence
 
@@ -127,6 +129,7 @@ Tools are authored by OffSeq, not PhuongIT. Local runtime testing remains pendin
 ## 05 · References
 
 - [Microsoft Security guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/)
+- [Beckhoff Security Advisory 2026-003](https://download.beckhoff.com/download/Document/product-security/Advisories/advisory-2026-003.pdf)
 - [Microsoft MSRC](https://msrc.microsoft.com/update-guide/)
 - [Palo Alto Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/)
 - [OffSeq advisory](https://nemesiis.org/) · [Upstream toolkit](https://github.com/offseq/nemesiis-check)
