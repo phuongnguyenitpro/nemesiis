@@ -7,7 +7,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.2.0-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
-![Updated](https://img.shields.io/badge/updated-2026--12--24-64748b)
+![Updated](https://img.shields.io/badge/updated-2026--12--26-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · [Changelog](CHANGELOG.md)
@@ -24,7 +24,7 @@ A public defensive security resource maintained by PhuongIT for system administr
 
 ## Global Impact Dashboard | PhuongIT
 
-*Reviewed 24 December 2026, 01:00 UTC (scoped Beckhoff OT advisory and KB reference update; impact cutoffs unchanged). Not a real-time feed.*
+*Reviewed 26 December 2026, 01:20 UTC (scoped Barracuda advisory update; impact cutoffs unchanged). Not a real-time feed.*
 
 | Impacted servers (Huntress) | Organizations (Huntress) | Investigated servers (Sophos) | Customers (Sophos) |
 | :---: | :---: | :---: | :---: |
@@ -44,6 +44,8 @@ Huntress: Dec 15, 19:21 UTC; 1,712 partners; +327 servers (+9.63%) since Dec 12.
 > **Dec 18 alert: IIS2Bleed active exploitation confirmed.** [NCSC-NL](https://www.ncsc.nl/en/alerts/case-microsoft-net-framework-nemesiis) · [Exchange key rotation](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/)
 
 > **Dec 21 OT alert: Beckhoff Security Advisory 2026-003 v1.0.** Windows IoT-based IPC/CX devices may be affected; this is product exposure scope, not confirmed compromises. [Advisory digest](docs/beckhoff-advisory-2026-003.md) · [Original PDF](https://download.beckhoff.com/download/Document/product-security/Advisories/advisory-2026-003.pdf)
+
+> **Dec 24 Barracuda alert:** Product assessment expanded to all three CVEs; no new confirmed incident or IOC. [Vendor advisory](https://trust.barracuda.com/security/cve-2026-142748-NemesIIS) · [Review](impact/reports/2026/2026-12-26.md)
 
 ## At a glance
 
