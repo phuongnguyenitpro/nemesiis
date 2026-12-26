@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-26 — Barracuda advisory update (v1.2.0 unchanged)
+- Added vendor product assessment and documented conflicting IIS2Bleed patch description; no patch matrix, IOC, impact or firewall changes. [Scoped review](impact/reports/2026/2026-12-26.md).
+
 ## 2026-12-24 — Beckhoff OT advisory and KB reference update (toolkit v1.2.0 unchanged)
 - Added first-party Beckhoff Advisory 2026-003 v1.0 (published Dec 21), Windows IoT IPC/CX product exposure, TwinCAT HMI scope and two-track OT patch guidance including ESU/compatibility precautions.
 - Added two Microsoft-confirmed Dec 8 .NET KB references (KB5139806 and KB5139772); unique KB reference count 16 → 18. This is a reference expansion, not new patch release.
