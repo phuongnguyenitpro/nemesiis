@@ -7,7 +7,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.2.0-2563eb)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20IIS-0078d4)
-![Updated](https://img.shields.io/badge/updated-2026--12--24-64748b)
+![Updated](https://img.shields.io/badge/updated-2026--12--26-64748b)
 ![IOC](https://img.shields.io/badge/IOC-review%20required-d97706)
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · [Changelog](CHANGELOG.md)
@@ -24,7 +24,7 @@ Dự án chia sẻ tri thức phòng thủ công khai do PhuongIT duy trì, dàn
 
 ## Global Impact Dashboard | PhuongIT
 
-*Rà soát 24/12/2026, 01:00 UTC (bổ sung cảnh báo OT Beckhoff và tham chiếu KB; giữ nguyên mốc thống kê ảnh hưởng) — không phải dữ liệu thời gian thực.*
+*Rà soát 26/12/2026, 01:20 UTC (bổ sung Barracuda; giữ nguyên mốc thống kê ảnh hưởng) — không phải dữ liệu thời gian thực.*
 
 | Máy chủ ảnh hưởng (Huntress) | Tổ chức (Huntress) | Máy chủ điều tra (Sophos) | Khách hàng (Sophos) |
 | :---: | :---: | :---: | :---: |
@@ -44,6 +44,8 @@ Huntress: 15/12, 19:21 UTC; 1.712 đối tác; tăng 327 máy chủ (+9,63%) so 
 > **Cảnh báo 18/12: IIS2Bleed đã được xác nhận khai thác thực tế.** [NCSC-NL](https://www.ncsc.nl/en/alerts/case-microsoft-net-framework-nemesiis) · [Exchange key rotation](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/)
 
 > **Cảnh báo OT 21/12: Beckhoff Security Advisory 2026-003 v1.0.** IPC/CX chạy Windows IoT có thể bị ảnh hưởng; đây là phạm vi sản phẩm dễ tổn thương, không phải số ca xâm nhập. [Thông tin hãng và hướng dẫn](docs/beckhoff-advisory-2026-003.md) · [Bản gốc PDF](https://download.beckhoff.com/download/Document/product-security/Advisories/advisory-2026-003.pdf)
+
+> **Cảnh báo Barracuda 24/12:** Mở rộng đánh giá sản phẩm sang cả ba CVE; chưa có IOC hoặc ca xâm nhập mới được xác nhận. [Nguồn hãng](https://trust.barracuda.com/security/cve-2026-142748-NemesIIS) · [Báo cáo](impact/reports/2026/2026-12-26.md)
 
 ## Tổng quan dữ liệu
 
