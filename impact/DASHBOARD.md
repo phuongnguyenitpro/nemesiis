@@ -1,5 +1,5 @@
 # Global Impact Dashboard | PhuongIT
-Reviewed 2026-12-24 01:00 UTC (scoped Beckhoff product advisory and KB reference update); impact cutoffs unchanged. Observation cutoffs differ.
+Reviewed 2026-12-26 01:20 UTC (scoped Barracuda advisory update); impact cutoffs unchanged.
 
 | Huntress impacted servers | Huntress organizations | Sophos investigated servers | Sophos customers |
 | :---: | :---: | :---: | :---: |
@@ -29,3 +29,6 @@ IIS2Bleed (CVE-2026-145705): NCSC-NL update Dec 17 16:00 confirms Microsoft repo
 
 ## 2026-12-20 update
 Added historical payload-delivery attribution from [Field Effect](https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748); no new unique IPv4 or P1 candidate. Impact statistics unchanged. [Daily review](reports/2026/2026-12-20.md).
+
+## Barracuda product assessment
+[Barracuda advisory](https://trust.barracuda.com/security/cve-2026-142748-NemesIIS), updated 2026-12-24 20:00 UTC, extends product assessment to CVE-2026-105519 and CVE-2026-145705. Assessment remains in progress. High confidence in vendor-reported scope only; no new malicious IOC, victim count or loss established. Its IIS2Bleed patch description conflicts with [CERT-EU](https://cert.europa.eu/publications/security-advisories/2026-024); retain existing Windows/.NET patch matrix and prior exploitation status.
