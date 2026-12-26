@@ -28,3 +28,6 @@ See [daily report](../reports/2026/2026-12-18.md). No new aggregate impact count
 - [Microsoft Support KB5139772](https://support.microsoft.com/en-gb/servicing/dotnetframework/windows-10/1809/2026/12/december-8-2026-5139772) · [Microsoft Update Catalog](https://catalog.update.microsoft.com/Search.aspx?q=5139772) — Dec 8 .NET update covering Windows 10 1809 and Windows Server 2019, explicitly addresses CVE-2026-142748.
 
 [Scoped daily report](../reports/2026/2026-12-24.md). No new IOC or incident count established by these sources.
+
+## Reviewed 2026-12-26
+- [Barracuda advisory](https://trust.barracuda.com/security/cve-2026-142748-NemesIIS), updated 2026-12-24 20:00 UTC, extends product assessment to CVE-2026-105519 and CVE-2026-145705. Assessment remains in progress. High confidence in vendor-reported scope only; no new malicious IOC, victim count or loss established. Its IIS2Bleed patch description conflicts with [CERT-EU](https://cert.europa.eu/publications/security-advisories/2026-024); retain existing Windows/.NET patch matrix and prior exploitation status.
